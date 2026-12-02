@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathilde Arts · Atelier de Plastique · 3º Primaria</title>
+<meta name="description" content="Atelier de plastique en français pour 3º de Primaria (Aragón). Planches, explications, idées, astuces, rubriques et évaluation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600;1,9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23e8553d'/%3E%3Ccircle cx='22' cy='24' r='6' fill='%23f2b134'/%3E%3Ccircle cx='40' cy='20' r='5' fill='%231f8a8a'/%3E%3Ccircle cx='44' cy='36' r='5' fill='%233b3f8f'/%3E%3Ccircle cx='26' cy='42' r='7' fill='%23fbf6ee'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#fbf6ee; --paper2:#f4ecdf; --ink:#2b2433; --ink2:#5d546a; --line:#e3d8c6;
+  --red:#e8553d; --ochre:#f2b134; --teal:#1f8a8a; --indigo:#3b3f8f; --rose:#e98aa6; --green:#5e9e4a; --violet:#7b5ea7; --sky:#59a9d8;
+  --shadow:0 2px 0 rgba(43,36,51,.06), 0 10px 30px -12px rgba(43,36,51,.25);
+  --r:18px;
+  --f-title:'Fraunces', Georgia, serif; --f-hand:'Caveat Brush', 'Comic Sans MS', cursive; --f-body:'Nunito', system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--f-body);color:var(--ink);background:var(--paper);line-height:1.55;font-size:16.5px;
+  background-image:
+   radial-gradient(circle at 12% 8%, rgba(242,177,52,.13) 0 160px, transparent 161px),
+   radial-gradient(circle at 92% 22%, rgba(31,138,138,.10) 0 220px, transparent 221px),
+   radial-gradient(circle at 70% 96%, rgba(233,138,166,.12) 0 200px, transparent 201px),
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-attachment:fixed;}
+a{color:var(--indigo)}
+button{font-family:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+/* Header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(251,246,238,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px dashed var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.logo svg{width:44px;height:44px;transform:rotate(-8deg);transition:transform .4s}
+.logo:hover svg{transform:rotate(12deg) scale(1.06)}
+.logo b{font-family:var(--f-hand);font-weight:400;font-size:30px;line-height:1;letter-spacing:.5px}
+.logo b span{color:var(--red)}
+.logo small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--ink2);font-weight:800}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav.main a{text-decoration:none;color:var(--ink);font-weight:800;font-size:14.5px;padding:8px 13px;border-radius:999px;transition:.2s;white-space:nowrap}
+nav.main a:hover{background:var(--paper2)}
+nav.main a.on{background:var(--ink);color:var(--paper)}
+nav.main a.prof{border:2px solid var(--ink)}
+nav.main a.prof.on{background:var(--red);border-color:var(--red)}
+.burger{display:none;margin-left:auto;background:none;border:2px solid var(--ink);border-radius:12px;padding:7px 10px;cursor:pointer;font-weight:800}
+@media(max-width:880px){
+  .burger{display:block}
+  nav.main{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);flex-direction:column;padding:12px 20px 18px;border-bottom:2px dashed var(--line)}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 14px}
+}
+main{min-height:70vh;padding-bottom:60px}
+.view{animation:fadein .45s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* Hero */
+.hero{position:relative;padding:58px 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.kicker{font-family:var(--f-hand);font-size:24px;color:var(--teal);transform:rotate(-2deg);display:inline-block}
+h1.big{font-family:var(--f-title);font-weight:900;font-size:clamp(44px,7.4vw,92px);line-height:.95;margin:6px 0 16px;letter-spacing:-1.5px}
+h1.big em{font-style:italic;font-weight:800;color:var(--red);position:relative}
+h1.big em::after{content:"";position:absolute;left:-4px;right:-4px;bottom:4px;height:14px;background:var(--ochre);opacity:.45;z-index:-1;border-radius:6px;transform:rotate(-1.5deg)}
+.lead{font-size:19px;color:var(--ink2);max-width:560px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:2.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:11px 18px;border-radius:999px;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;transition:transform .15s, box-shadow .15s, background .2s;box-shadow:3px 3px 0 var(--ink)}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.primary{background:var(--red);color:#fff}
+.btn.teal{background:var(--teal);color:#fff}
+.btn.ochre{background:var(--ochre)}
+.btn.indigo{background:var(--indigo);color:#fff}
+.btn.sm{padding:7px 12px;font-size:13.5px;box-shadow:2px 2px 0 var(--ink)}
+.btn.ghost{box-shadow:none;border-style:dashed}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.palette-art{position:relative;aspect-ratio:1/1;max-width:430px;margin:0 auto;width:100%}
+.palette-art svg{width:100%;height:100%;filter:drop-shadow(0 18px 24px rgba(43,36,51,.18))}
+.blob{animation:wobble 9s ease-in-out infinite;transform-origin:center}
+@keyframes wobble{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(4deg) scale(1.03)}}
+/* Sections */
+section.block{padding:34px 0}
+h2.sec{font-family:var(--f-title);font-weight:900;font-size:clamp(30px,4.4vw,46px);margin:0 0 6px;letter-spacing:-.5px}
+h2.sec .hand{font-family:var(--f-hand);font-weight:400;color:var(--red);font-size:.8em;margin-left:6px}
+.sub{color:var(--ink2);margin:0 0 22px;max-width:760px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;font-weight:800;padding:5px 11px;border-radius:999px;background:var(--paper2);border:1.5px solid var(--line);color:var(--ink)}
+.chip.c1{background:#fde4df;border-color:#f6b8ac}
+.chip.c2{background:#dcefee;border-color:#a8d4d3}
+.chip.c3{background:#fdf0d2;border-color:#f3d28b}
+.chip.c4{background:#e3e4f4;border-color:#b5b8e2}
+/* Cards */
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{background:#fffdf8;border:2px solid var(--ink);border-radius:var(--r);padding:20px;box-shadow:var(--shadow);position:relative}
+.tape{position:absolute;top:-12px;left:50%;width:96px;height:24px;transform:translateX(-50%) rotate(-3deg);background:rgba(242,177,52,.55);border-left:2px dashed rgba(255,255,255,.6);border-right:2px dashed rgba(255,255,255,.6)}
+.pcard{cursor:pointer;text-decoration:none;color:inherit;display:flex;flex-direction:column;padding:0;overflow:hidden;transition:transform .25s cubic-bezier(.2,.8,.3,1.3), box-shadow .25s}
+.pcard:nth-child(3n+1){transform:rotate(-.6deg)} .pcard:nth-child(3n+2){transform:rotate(.5deg)} .pcard:nth-child(3n){transform:rotate(-.2deg)}
+.pcard:hover{transform:rotate(0) translateY(-6px) scale(1.015);box-shadow:8px 10px 0 var(--ink)}
+.pcard .art{height:170px;display:flex;align-items:center;justify-content:center;border-bottom:2px solid var(--ink);position:relative}
+.pcard .art svg{width:100%;height:100%}
+.pcard .num{position:absolute;top:10px;left:12px;font-family:var(--f-hand);font-size:26px;background:var(--paper);border:2px solid var(--ink);border-radius:50%;width:46px;height:46px;display:flex;align-items:center;justify-content:center}
+.pcard .mois{position:absolute;top:12px;right:12px;font-weight:800;font-size:12px;background:var(--ink);color:var(--paper);padding:4px 10px;border-radius:999px;letter-spacing:.5px;text-transform:uppercase}
+.pcard .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pcard h3{font-family:var(--f-title);font-weight:800;font-size:22px;margin:0;line-height:1.1}
+.pcard p{margin:0;color:var(--ink2);font-size:14.5px}
+.pcard .meta{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap}
+.now{position:absolute;bottom:-1px;right:14px;background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:3px 10px;border-radius:8px 8px 0 0;letter-spacing:.5px}
+/* Filters */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.filters button{border:2px solid var(--ink);background:transparent;padding:7px 14px;border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+.filters button.on{background:var(--ink);color:var(--paper)}
+/* Detail */
+.detail-hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:40px 0 18px}
+@media(max-width:900px){.detail-hero{grid-template-columns:1fr}}
+.detail-hero .artbox{border:2.5px solid var(--ink);border-radius:26px;overflow:hidden;aspect-ratio:4/3;box-shadow:8px 8px 0 var(--ink);transform:rotate(1.5deg);background:#fff}
+.detail-hero .artbox svg{width:100%;height:100%;display:block}
+.back{display:inline-flex;gap:6px;align-items:center;font-weight:800;text-decoration:none;color:var(--ink2);margin-top:18px}
+.ptitle{font-family:var(--f-title);font-weight:900;font-size:clamp(36px,5.6vw,64px);line-height:1;margin:8px 0 10px;letter-spacing:-1px}
+.dgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}
+.dgrid > .card{grid-column:span 6}
+.dgrid > .card.full{grid-column:span 12}
+.dgrid > .card.third{grid-column:span 4}
+@media(max-width:900px){.dgrid > .card, .dgrid > .card.third{grid-column:span 12}}
+.card h4{font-family:var(--f-hand);font-weight:400;font-size:28px;margin:0 0 10px;display:flex;align-items:center;gap:10px;line-height:1}
+.card h4 .ic{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:18px;border:2px solid var(--ink);flex-shrink:0}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+ol.steps li{counter-increment:s;position:relative;padding:10px 0 10px 52px;border-bottom:1.5px dashed var(--line)}
+ol.steps li:last-child{border-bottom:none}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:8px;width:38px;height:38px;border-radius:50%;background:var(--pc,var(--red));color:#fff;font-family:var(--f-hand);font-size:22px;display:flex;align-items:center;justify-content:center;border:2px solid var(--ink)}
+ul.dots{padding:0;margin:0;list-style:none}
+ul.dots li{padding:6px 0 6px 26px;position:relative}
+ul.dots li::before{content:"";position:absolute;left:4px;top:13px;width:11px;height:11px;border-radius:50%;background:var(--pc,var(--teal));box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--ink)}
+.vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.vocab div{background:var(--paper2);border-radius:12px;padding:9px 12px;border:1.5px solid var(--line)}
+.vocab b{display:block;font-size:16px}
+.vocab span{color:var(--ink2);font-size:13.5px;font-style:italic}
+.artist{display:flex;gap:16px;align-items:flex-start}
+.artist .ava{flex-shrink:0;width:76px;height:76px;border-radius:50%;border:2.5px solid var(--ink);display:flex;align-items:center;justify-content:center;font-family:var(--f-title);font-weight:900;font-size:26px;color:#fff}
+.quote{font-family:var(--f-title);font-style:italic;font-size:19px;border-left:5px solid var(--pc,var(--ochre));padding:4px 0 4px 14px;margin:12px 0 0}
+.print-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--ink);color:var(--paper);border-radius:var(--r);padding:16px 20px;margin:24px 0}
+.print-bar .t{font-weight:800;margin-right:auto;display:flex;align-items:center;gap:10px}
+.print-bar .btn{box-shadow:2px 2px 0 rgba(255,255,255,.35);border-color:var(--paper)}
+/* Rubric table */
+table.rub{width:100%;border-collapse:separate;border-spacing:0;font-size:14px}
+table.rub th, table.rub td{padding:10px;border-bottom:1.5px solid var(--line);vertical-align:top;text-align:left}
+table.rub thead th{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.5px;background:var(--paper2)}
+table.rub thead th:first-child{border-radius:12px 0 0 0} table.rub thead th:last-child{border-radius:0 12px 0 0}
+table.rub td:first-child{font-weight:800;width:20%}
+.lv1{color:#b23a26}.lv2{color:#a6731a}.lv3{color:#1f7a7a}.lv4{color:#3b3f8f}
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+/* Calendar */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:12px;top:4px;bottom:4px;width:4px;border-radius:4px;background:repeating-linear-gradient(var(--ink) 0 8px, transparent 8px 14px)}
+.tl-month{position:relative;margin-bottom:26px}
+.tl-month::before{content:"";position:absolute;left:-30px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--mc,var(--red));border:3px solid var(--ink)}
+.tl-month h3{font-family:var(--f-title);font-weight:900;font-size:26px;margin:0 0 4px}
+.tl-month .note{color:var(--ink2);font-size:14.5px;margin:0 0 10px}
+.tl-items{display:flex;flex-wrap:wrap;gap:10px}
+.tl-items a{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);background:#fffdf8;border:2px solid var(--ink);border-radius:14px;padding:8px 14px 8px 8px;font-weight:800;box-shadow:3px 3px 0 var(--ink);transition:.15s}
+.tl-items a:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+.tl-items a i{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-style:normal;color:#fff;font-family:var(--f-hand);font-size:20px;border:2px solid var(--ink)}
+.banner{border:2.5px dashed var(--red);background:#fff4ef;border-radius:var(--r);padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.banner .em{font-size:30px;line-height:1}
+/* Curriculum */
+.ce-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.ce{border:2px solid var(--ink);border-radius:var(--r);padding:16px;background:#fffdf8;position:relative;overflow:hidden}
+.ce .code{font-family:var(--f-hand);font-size:30px;line-height:1}
+.ce::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--cc);opacity:.18}
+table.map{width:100%;border-collapse:collapse;font-size:14px;background:#fffdf8;border:2px solid var(--ink);border-radius:var(--r);overflow:hidden}
+table.map th,table.map td{border-bottom:1.5px solid var(--line);padding:9px 10px;text-align:center}
+table.map th:first-child,table.map td:first-child{text-align:left}
+table.map thead th{background:var(--ink);color:var(--paper);font-size:13px}
+.tick{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--teal);border:2px solid var(--ink)}
+/* Modal */
+.modal{position:fixed;inset:0;background:rgba(43,36,51,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;backdrop-filter:blur(3px)}
+.modal.open{display:flex}
+.modal .box{background:var(--paper);border:3px solid var(--ink);border-radius:24px;padding:28px;max-width:420px;width:100%;box-shadow:10px 10px 0 var(--ink);animation:pop .35s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes pop{from{transform:scale(.85) rotate(-3deg);opacity:0}to{transform:none;opacity:1}}
+.box h3{font-family:var(--f-title);font-weight:900;font-size:28px;margin:6px 0}
+.field{width:100%;padding:12px 14px;border:2.5px solid var(--ink);border-radius:14px;font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+.field:focus{outline:3px solid var(--ochre);outline-offset:1px}
+.err{color:var(--red);font-weight:800;font-size:14px;min-height:20px;margin:6px 0}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+/* Teacher */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2.5px solid var(--ink);margin-bottom:22px}
+.tabs button{border:2.5px solid var(--ink);border-bottom:none;background:var(--paper2);padding:10px 16px;border-radius:14px 14px 0 0;font-weight:800;cursor:pointer;font-size:14.5px;margin-bottom:-2.5px}
+.tabs button.on{background:#fffdf8;position:relative}
+.tabs button.on::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:4px;background:#fffdf8}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+select.field{width:auto;min-width:160px;padding:9px 12px;cursor:pointer}
+.classtabs{display:flex;gap:8px;flex-wrap:wrap}
+.classtabs button{border:2.5px solid var(--ink);border-radius:14px;padding:8px 16px;font-weight:900;cursor:pointer;background:#fffdf8;font-family:var(--f-title);font-size:18px}
+.classtabs button.on{background:var(--cls,var(--teal));color:#fff}
+.slist{display:grid;gap:8px}
+.srow{display:flex;align-items:center;gap:10px;background:#fffdf8;border:2px solid var(--ink);border-radius:14px;padding:8px 10px}
+.srow .n{width:30px;height:30px;border-radius:50%;background:var(--paper2);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;flex-shrink:0;border:1.5px solid var(--line)}
+.srow input{border:none;background:transparent;font:inherit;font-weight:700;flex:1;min-width:0;padding:4px}
+.srow input:focus{outline:2px dashed var(--ochre)}
+.iconbtn{border:none;background:transparent;cursor:pointer;font-size:18px;padding:4px 8px;border-radius:8px}
+.iconbtn:hover{background:var(--paper2)}
+table.eval{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:14px}
+table.eval th{font-size:12px;text-transform:uppercase;letter-spacing:.4px;text-align:center;padding:4px 6px;color:var(--ink2);vertical-align:bottom}
+table.eval th:first-child{text-align:left}
+table.eval td{background:#fffdf8;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);padding:8px 6px;text-align:center}
+table.eval td:first-child{border-left:2px solid var(--ink);border-radius:14px 0 0 14px;text-align:left;font-weight:800;padding-left:12px;min-width:150px}
+table.eval td:last-child{border-right:2px solid var(--ink);border-radius:0 14px 14px 0}
+.lvls{display:inline-flex;gap:3px}
+.lvls button{width:32px;height:32px;border-radius:9px;border:2px solid var(--ink);background:#fff;font-weight:900;cursor:pointer;font-size:14px;transition:.12s}
+.lvls button:hover{transform:translateY(-2px)}
+.lvls button.on.l1{background:#f4a493}.lvls button.on.l2{background:#f6d27f}.lvls button.on.l3{background:#8fd0c6}.lvls button.on.l4{background:#9da2e6}
+.grade{display:inline-flex;flex-direction:column;align-items:center;min-width:62px}
+.grade b{font-family:var(--f-title);font-size:22px;line-height:1}
+.qual{font-size:11px;font-weight:900;padding:2px 7px;border-radius:6px;margin-top:3px;letter-spacing:.4px}
+.q-IN{background:#fde0da;color:#a52e1b}.q-SU{background:#fdf0d2;color:#8a6110}.q-BI{background:#e6f2d9;color:#3f6f2c}.q-NT{background:#d8efee;color:#176a6a}.q-SB{background:#e1e2f6;color:#2f337c}
+.obs{width:100%;min-width:140px;border:1.5px dashed var(--line);border-radius:8px;padding:6px;font:inherit;font-size:13px;background:transparent;resize:vertical}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;margin-bottom:22px}
+.stat{border:2.5px solid var(--ink);border-radius:var(--r);padding:16px 18px;background:#fffdf8;position:relative;overflow:hidden}
+.stat .k{font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.6px;color:var(--ink2)}
+.stat .v{font-family:var(--f-title);font-weight:900;font-size:44px;line-height:1.05}
+.stat .bar{height:10px;border-radius:6px;background:var(--paper2);margin-top:10px;overflow:hidden;border:1.5px solid var(--ink)}
+.stat .bar i{display:block;height:100%;background:var(--cls,var(--teal));border-radius:4px;transition:width .8s cubic-bezier(.2,.8,.3,1)}
+.stat .dist{display:flex;height:16px;border-radius:6px;overflow:hidden;margin-top:10px;border:1.5px solid var(--ink)}
+.stat .dist i{display:block;height:100%}
+table.sum{border-collapse:collapse;font-size:13.5px;min-width:100%;background:#fffdf8}
+table.sum th,table.sum td{border:1.5px solid var(--line);padding:7px 8px;text-align:center;white-space:nowrap}
+table.sum thead th{background:var(--ink);color:var(--paper);font-size:12px;position:sticky;top:0}
+table.sum td.nm{text-align:left;font-weight:800;position:sticky;left:0;background:#fffdf8;z-index:1}
+table.sum tr.cls td{background:var(--paper2);font-weight:900;text-align:left;font-family:var(--f-title);font-size:16px}
+table.sum tr.avg td{font-weight:900;background:#fdf6e3}
+.heat{border-radius:6px;padding:3px 6px;font-weight:800;display:inline-block;min-width:40px}
+.empty{text-align:center;padding:40px 20px;color:var(--ink2);border:2.5px dashed var(--line);border-radius:var(--r)}
+.empty .big{font-size:46px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(120px);background:var(--ink);color:var(--paper);padding:12px 20px;border-radius:999px;font-weight:800;z-index:200;transition:transform .35s cubic-bezier(.2,.9,.3,1.3)}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;font-weight:700;color:var(--ink2);margin:8px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid var(--ink)}
+.cmpbars{display:grid;gap:12px}
+.cmpbars .row{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center}
+@media(max-width:600px){.cmpbars .row{grid-template-columns:1fr}}
+.cmpbars .lbl{font-weight:800;font-size:14px}
+.cmpbars .bars{display:grid;gap:4px}
+.cmpbars .b{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800}
+.cmpbars .b span.t{width:34px}
+.cmpbars .b .track{flex:1;height:16px;background:var(--paper2);border-radius:6px;overflow:hidden;border:1.5px solid var(--ink)}
+.cmpbars .b .track i{display:block;height:100%;border-radius:4px}
+footer{border-top:2px dashed var(--line);padding:26px 0 40px;color:var(--ink2);font-size:14px}
+footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+.tipsgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.tip{border:2px solid var(--ink);border-radius:var(--r);padding:16px;background:#fffdf8;transform:rotate(var(--rot,0deg))}
+.tip .e{font-size:30px}
+.tip b{display:block;font-family:var(--f-title);font-size:19px;margin:6px 0 4px}
+.tip p{margin:0;font-size:14.5px;color:var(--ink2)}
+.palette-dots{display:flex;gap:6px}
+.palette-dots i{width:18px;height:18px;border-radius:50%;border:2px solid var(--ink)}
+.hr-wave{height:22px;margin:10px 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='22'%3E%3Cpath d='M0 11 Q15 0 30 11 T60 11' fill='none' stroke='%232b2433' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center}
+.small{font-size:13px;color:var(--ink2)}
+.unlock-badge{display:inline-flex;align-items:center;gap:6px;background:#e6f2d9;color:#3f6f2c;font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px;border:1.5px solid #9cc48a}
+/* Bilingue : español en petit */
+.es{display:block;font-family:var(--f-body);font-size:.8em;font-weight:600;font-style:italic;color:#86798f;line-height:1.35;margin-top:3px;letter-spacing:0;text-transform:none}
+.es::before{content:"ES · ";font-style:normal;font-weight:900;font-size:.85em;color:#c2a77d;letter-spacing:.5px}
+.es.nob::before{content:""}
+.es.lg{font-size:.42em;margin-top:6px}
+.pcard h3 .es.lg,.tip b .es.lg,.card h3 .es.lg{font-size:.68em}
+.es.blk{font-size:14px;border-top:1.5px dashed var(--line);padding-top:8px;margin-top:10px}
+h4 .es{font-size:.5em;margin:0}
+h4 .hb{display:flex;flex-direction:column}
+.nes{display:block;font-size:10px;font-weight:700;font-style:italic;opacity:.65;line-height:1;margin-top:1px}
+nav.main a{text-align:center;line-height:1.15}
+.chip .es{display:inline;font-size:.85em;margin:0 0 0 4px}
+.chip .es::before{content:"/ "}
+.sh-es{font-size:7.6pt;color:#666;font-style:italic;display:block;line-height:1.2}
+/* PRINT */
+#print-area{display:none}
+@media print{
+  @page{size:A4;margin:11mm}
+  body{background:#fff !important;font-size:11pt}
+  body > *:not(#print-area){display:none !important}
+  #print-area{display:block !important}
+  .sheet{page-break-after:always;break-after:page}
+  .sheet:last-child{page-break-after:auto;break-after:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.sheet{font-family:var(--f-body);color:#222;width:100%}
+.sh-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2.5px solid #222;padding-bottom:6px;margin-bottom:8px}
+.sh-head .lg{font-family:var(--f-hand);font-size:24pt;line-height:1}
+.sh-head .lg span{color:var(--red)}
+.sh-head .nb{font-family:var(--f-hand);font-size:16pt;border:2px solid #222;border-radius:50%;width:38px;height:38px;display:flex;align-items:center;justify-content:center}
+.sh-id{display:grid;grid-template-columns:2.2fr 1fr 1fr;gap:12px;font-weight:700;font-size:10.5pt;margin:6px 0 8px}
+.sh-id div{border-bottom:1.5px dotted #222;padding-bottom:3px}
+.sh-title{font-family:var(--f-title);font-weight:900;font-size:24pt;margin:2px 0 0;line-height:1.05}
+.sh-sub{font-style:italic;color:#555;margin:0 0 6px;font-size:11pt}
+.sh-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0}
+.sh-box{border:2px solid #222;border-radius:12px;padding:6px 10px;font-size:9.3pt;line-height:1.3}
+.sh-box h5{font-family:var(--f-hand);font-weight:400;font-size:14pt;margin:0 0 3px}
+.sh-box ol,.sh-box ul{margin:0;padding-left:18px}
+.sh-box li{margin:1px 0}
+.sh-frame{border:2.5px solid #222;border-radius:14px;margin:8px 0;padding:6px;position:relative}
+.sh-frame svg{width:100%;display:block;max-height:92mm}
+.sh-auto{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;border:2px dashed #222;border-radius:12px;padding:6px 12px;font-size:10pt}
+.sh-faces{display:flex;gap:12px}
+.sh-faces div{text-align:center;font-size:8.5pt;font-weight:700}
+.sh-lines{display:grid;gap:9px}
+.sh-lines div{border-bottom:1.3px dotted #222;padding-bottom:2px}
+.sh-vocab{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:9.5pt}
+.sh-vocab b{font-weight:800}
+table.prub{width:100%;border-collapse:collapse;font-size:9.6pt;margin-top:8px}
+table.prub th,table.prub td{border:1.5px solid #222;padding:6px;vertical-align:top}
+table.prub thead th{background:#eee}
+table.prub td.cr{font-weight:800;width:17%}
+table.prub td.sc{width:9%;text-align:center}
+.prub-foot{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px;font-size:10pt}
+.prub-foot div{border:2px solid #222;border-radius:10px;padding:8px;min-height:64px}
+.p-sum table{width:100%;border-collapse:collapse;font-size:8.5pt}
+.p-sum th,.p-sum td{border:1px solid #444;padding:3px 4px;text-align:center}
+.p-sum td.nm{text-align:left;font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#/accueil" aria-label="Mathilde Arts – accueil">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M33 5C17 5 5 16 5 31c0 14 11 27 25 27 6 0 8-3 7-7-1-3 0-6 4-6h7c9 0 13-6 13-14C61 17 49 5 33 5z" fill="#f4e3c8" stroke="#2b2433" stroke-width="3"/><circle cx="20" cy="24" r="5.5" fill="#e8553d" stroke="#2b2433" stroke-width="2"/><circle cx="33" cy="16" r="5" fill="#f2b134" stroke="#2b2433" stroke-width="2"/><circle cx="46" cy="22" r="5" fill="#1f8a8a" stroke="#2b2433" stroke-width="2"/><circle cx="17" cy="39" r="5" fill="#3b3f8f" stroke="#2b2433" stroke-width="2"/><circle cx="30" cy="45" r="4" fill="#fbf6ee" stroke="#2b2433" stroke-width="2"/></svg>
+      <div><b>Mathilde <span>Arts</span></b><small>Atelier de plastique · 3º</small></div>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu">☰ Menu</button>
+    <nav class="main" id="nav">
+      <a href="#/accueil" data-r="accueil">Accueil<span class="nes">Inicio</span></a>
+      <a href="#/planches" data-r="planches">Les planches<span class="nes">Las láminas</span></a>
+      <a href="#/calendrier" data-r="calendrier">Calendrier<span class="nes">Calendario</span></a>
+      <a href="#/atelier" data-r="atelier">Idées &amp; astuces<span class="nes">Ideas y trucos</span></a>
+      <a href="#/curriculum" data-r="curriculum">Curriculum<span class="nes">Currículo BOA</span></a>
+      <a href="#/prof" data-r="prof" class="prof">🔒 Espace Mathilde<span class="nes">Área privada</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="font-family:var(--f-hand);font-size:22px;color:var(--ink)">Mathilde <span style="color:var(--red)">Arts</span></b><br>Arts plastiques et visuels · 3º de Primaria · Section bilingue<span class="es">Educación Plástica y Visual · 3º de Educación Primaria · Sección bilingüe de francés</span></div>
+    <div>Référence : Orden ECD/1112/2022 (BOA) mod. Orden ECD/866/2024 · Curso 2026-2027</div>
+  </div>
+</footer>
+
+<div class="modal" id="pwModal" role="dialog" aria-modal="true" aria-labelledby="pwTitle">
+  <div class="box" id="pwBox">
+    <div style="font-size:42px">🎨🔐</div>
+    <h3 id="pwTitle">Espace de Mathilde<span class="es lg">Área privada de Mathilde</span></h3>
+    <p class="small" id="pwMsg">Entre le mot de passe pour imprimer les fiches et accéder à l’évaluation.</p>
+    <p class="es" style="margin:-6px 0 10px">Introduce la contraseña para continuar.</p>
+    <input type="password" class="field" id="pwInput" placeholder="Mot de passe" autocomplete="current-password">
+    <div class="err" id="pwErr"></div>
+    <div style="display:flex;gap:10px;justify-content:flex-end">
+      <button class="btn ghost sm" id="pwCancel">Annuler</button>
+      <button class="btn primary sm" id="pwOk">Entrer ✨</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<div id="print-area"></div>
+
+<script>
+"use strict";
+/* =========================================================
+   MATHILDE ARTS — données pédagogiques
+   ========================================================= */
+const CLASSES = [
+  {id:"3A", nom:"3º A", col:"#e8553d"},
+  {id:"3B", nom:"3º B", col:"#1f8a8a"},
+  {id:"3C", nom:"3º C", col:"#3b3f8f"}
+];
+const LEVELS = [
+  {n:1, nom:"À commencer", es:"Iniciado"},
+  {n:2, nom:"En cours", es:"En proceso"},
+  {n:3, nom:"Acquis", es:"Adquirido"},
+  {n:4, nom:"Expert·e", es:"Avanzado"}
+];
+const CE = {
+  "CE.EPV.1": {c:"#e8553d", t:"Descubrir y observar", d:"Descubrir propuestas artísticas de diferentes géneros, estilos, épocas y culturas (plásticas y visuales) a través de la recepción activa, para desarrollar la curiosidad y el respeto por la diversidad y enriquecer la cultura artística."},
+  "CE.EPV.2": {c:"#f2b134", t:"Investigar y experimentar", d:"Investigar sobre manifestaciones culturales y artísticas y sus contextos empleando diversos canales y medios, y experimentar con técnicas, materiales y soportes para desarrollar el pensamiento propio y la identidad cultural."},
+  "CE.EPV.3": {c:"#1f8a8a", t:"Expresar y crear", d:"Expresar y comunicar de manera creativa ideas, sentimientos y emociones, experimentando con las posibilidades del lenguaje visual (punto, línea, forma, color, textura) y con distintos medios, para producir obras propias."},
+  "CE.EPV.4": {c:"#3b3f8f", t:"Crear en grupo y difundir", d:"Participar del diseño, la elaboración y la difusión de producciones culturales y artísticas individuales o colectivas, poniendo en valor el proceso y asumiendo diferentes funciones, para desarrollar la creatividad, la cooperación y la autoestima."}
+};
+
+const PLANCHES = [
+/* ---------- 1er TRIMESTRE : décembre (reprise) ---------- */
+{ id:"sapin", n:1, tri:1, mois:"Décembre", moisN:12, col:"#1f8a8a", col2:"#e8553d", seances:1,
+  titre:"Le sapin géométrique", sous:"Formes géométriques & couleurs chaudes / froides",
+  explication:"Un sapin peut être construit seulement avec des formes géométriques : des triangles, des cercles, des losanges… On remplit chaque forme d’une couleur. Les <b>couleurs chaudes</b> (rouge, orange, jaune) font penser au feu et au soleil. Les <b>couleurs froides</b> (bleu, vert, violet) font penser à la neige et à la glace. Quand on met une couleur chaude à côté d’une couleur froide, on crée un <b>contraste</b> : ça « saute aux yeux » !",
+  artiste:{nom:"Sonia Delaunay", ini:"SD", info:"Artiste qui a vécu à Paris (1885-1979). Elle peignait des cercles et des formes de toutes les couleurs, qui semblent danser. Elle a aussi créé des tissus, des vêtements et même des voitures décorées !", q:"Les couleurs, c’est comme de la musique pour les yeux."},
+  objectifs:["Reconnaître et tracer des formes géométriques","Classer les couleurs en chaudes et froides","Créer un contraste dans une composition"],
+  materiel:["La fiche imprimée","Crayons de couleur et feutres","Une règle","Gommettes rondes (optionnel)","Paillettes ou papier doré pour l’étoile (optionnel)"],
+  etapes:["Observe le sapin de ta fiche : il est fait de petits triangles.","Choisis ta famille : sapin CHAUD ou sapin FROID ?","Colorie chaque triangle avec une couleur de ta famille (varie les tons !).","Ajoute des boules (cercles) avec l’AUTRE famille de couleurs : c’est le contraste.","Décore le tronc avec des rayures et l’étoile en jaune ou doré.","Écris « Joyeux Noël » en lettres géométriques sous ton sapin."],
+  vocab:[["la forme","la forma"],["le triangle","el triángulo"],["le cercle","el círculo"],["le losange","el rombo"],["une couleur chaude","un color cálido"],["une couleur froide","un color frío"],["le contraste","el contraste"]],
+  idees:["Sapin géant collectif sur la porte de la classe : chaque élève colorie un triangle.","Version 3D : découper le sapin et le plier en accordéon.","Remplacer les couleurs par des motifs : rayures, pois, zigzags."],
+  astuces:["Montrer un sapin chaud et un sapin froid au tableau avant de commencer.","Feutres pour les grandes surfaces, crayons pour les détails.","DUA : prévoir des formes prédécoupées pour les élèves qui en ont besoin."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3"], saberes:"Formas geométricas básicas; colores cálidos y fríos; contraste cromático.",
+  gab:"sapin",
+  rub:[
+   {c:"Formes géométriques", d:["Ne reconnaît pas encore les formes.","Reconnaît quelques formes avec aide.","Reconnaît et utilise triangles, cercles et losanges.","Utilise les formes avec précision et en invente de nouvelles."]},
+   {c:"Couleurs chaudes / froides", d:["Mélange les familles sans les distinguer.","Distingue les familles avec des erreurs.","Utilise correctement sa famille de couleurs.","Joue avec les nuances et nomme les couleurs en français."]},
+   {c:"Contraste & composition", d:["Pas de contraste visible.","Contraste dans une partie du dessin.","Contraste clair entre sapin et décorations.","Composition équilibrée et très expressive."]},
+   {c:"Soin & finition", d:["Travail inachevé ou peu soigné.","Coloriage qui dépasse souvent.","Travail propre et terminé.","Travail très soigné avec des détails personnels."]}
+  ]},
+{ id:"flocons", n:2, tri:1, mois:"Décembre", moisN:12, col:"#59a9d8", col2:"#3b3f8f", seances:1,
+  titre:"Flocons de neige symétriques", sous:"Pliage, découpage & symétrie",
+  explication:"Un flocon de neige a toujours <b>six branches</b>. Il est <b>symétrique</b> : si on le plie en deux, les deux moitiés sont pareilles, comme dans un miroir. En pliant une feuille ronde plusieurs fois et en découpant de petites formes sur les bords, on obtient un flocon unique : <b>aucun flocon n’est identique à un autre</b> !",
+  artiste:{nom:"Wilson A. Bentley", ini:"WB", info:"Un fermier américain passionné (1865-1931) qui a été le premier à photographier des flocons de neige au microscope. Il en a photographié plus de 5 000 et n’en a jamais trouvé deux pareils.", q:"Chaque flocon est un petit chef-d’œuvre."},
+  objectifs:["Comprendre la symétrie axiale","Plier et découper avec précision","Créer un motif original et répétitif"],
+  materiel:["Feuilles blanches ou papier de soie","Des ciseaux à bouts ronds","Un crayon","Fil de laine pour suspendre","Papier bleu foncé pour le fond"],
+  etapes:["Découpe le cercle de ta fiche.","Plie-le en deux (demi-cercle).","Plie encore en trois parts égales (comme une part de gâteau).","Dessine au crayon des petites formes sur les bords : triangles, demi-cercles, encoches.","Découpe doucement les formes dessinées (ne coupe pas tout le bord !).","Déplie… surprise ! Colle ton flocon sur le papier bleu."],
+  vocab:[["le flocon","el copo"],["la symétrie","la simetría"],["plier","doblar"],["découper","recortar"],["la branche","la rama"],["le miroir","el espejo"]],
+  idees:["Suspendre les flocons au plafond pour faire tomber la « neige » en classe.","Comparer les flocons : trouver deux flocons pareils (impossible !).","Lier avec les maths : compter les axes de symétrie."],
+  astuces:["Faire une démonstration du pliage en grand au tableau avec une feuille A3.","Le papier fin (soie, machine) se découpe beaucoup mieux.","Rappel sécurité : on se déplace avec les ciseaux fermés et la pointe en bas."],
+  ce:["CE.EPV.2","CE.EPV.3"], saberes:"Simetría; técnicas de plegado y recorte; formas naturales.",
+  gab:"flocon",
+  rub:[
+   {c:"Pliage & découpage", d:["Ne réussit pas encore à plier ni découper.","Plie avec aide ; découpage irrégulier.","Plie et découpe correctement.","Découpe fine et précise, formes complexes."]},
+   {c:"Symétrie", d:["Le flocon n’est pas symétrique.","Symétrie partielle.","Flocon symétrique à six branches.","Explique la symétrie avec ses mots en français."]},
+   {c:"Originalité du motif", d:["Motif très simple ou copié.","Quelques formes différentes.","Motif varié et personnel.","Motif très original et complexe."]},
+   {c:"Sécurité & soin", d:["N’utilise pas les ciseaux en sécurité.","Besoin de rappels fréquents.","Utilise le matériel correctement.","Autonome, soigneux·se et aide les autres."]}
+  ]},
+{ id:"pointillisme", n:3, tri:1, mois:"Décembre", moisN:12, col:"#e8553d", col2:"#f2b134", seances:2,
+  titre:"Carte de vœux pointilliste", sous:"Le point & le mélange optique des couleurs",
+  explication:"Le <b>pointillisme</b> est une technique de peinture où l’on fait des milliers de <b>petits points</b> de couleurs pures, les uns à côté des autres. De loin, nos yeux mélangent les couleurs : des points bleus et jaunes côte à côte paraissent verts ! On appelle ça le <b>mélange optique</b>. Avec cette technique, tu vas créer une carte de vœux pour ta famille.",
+  artiste:{nom:"Georges Seurat", ini:"GS", info:"Peintre français (1859-1891) qui a inventé le pointillisme. Il passait des mois sur un seul tableau, point par point, comme un scientifique des couleurs.", q:"La peinture, c’est l’art de creuser une surface."},
+  objectifs:["Découvrir le point comme élément plastique","Expérimenter le mélange optique","Réaliser une production à offrir (carte de vœux)"],
+  materiel:["La fiche-carte imprimée (bristol si possible)","Cotons-tiges","Gouache (couleurs primaires + blanc)","Feutres à pointe ronde","Un crayon"],
+  etapes:["Plie ta carte en deux sur la ligne pointillée.","Au crayon, dessine très légèrement un motif simple : bougie, étoile, bonhomme de neige, boule…","Trempe un coton-tige dans la gouache et fais des points serrés à l’intérieur.","Utilise 2 couleurs côte à côte pour voir le mélange optique (bleu + jaune, rouge + jaune…).","Remplis le fond avec des points plus espacés d’une autre couleur.","À l’intérieur, écris ton message en français et signe."],
+  vocab:[["le point","el punto"],["le pointillisme","el puntillismo"],["le coton-tige","el bastoncillo"],["mélanger","mezclar"],["la carte de vœux","la tarjeta de felicitación"],["Joyeuses fêtes !","¡Felices fiestas!"]],
+  idees:["Tester d’abord sur une bande de papier : « mon nuancier de points ».","Faire le jeu de loin/de près : reculer de 3 mètres et observer.","Envoyer les cartes à une résidence de personnes âgées de Zuera ou du quartier."],
+  astuces:["Un coton-tige par couleur pour éviter les mélanges sales.","Peu de gouache : un point = un petit « tampon ».","Séance 1 : motif + points ; séance 2 : fond + message (laisser sécher entre les deux)."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3","CE.EPV.4"], saberes:"El punto como elemento plástico; mezcla óptica; difusión de la obra (regalo).",
+  gab:"carte",
+  rub:[
+   {c:"Technique du point", d:["Fait des traits ou des taches.","Points irréguliers ou très espacés.","Points réguliers et serrés.","Points maîtrisés, taille variée selon l’effet."]},
+   {c:"Mélange optique", d:["Une seule couleur utilisée.","Couleurs juxtaposées sans effet.","Mélange optique visible sur une partie.","Mélange optique réussi et expliqué."]},
+   {c:"Idée & composition", d:["Motif absent ou peu lisible.","Motif simple, fond vide.","Motif clair avec fond travaillé.","Composition originale et harmonieuse."]},
+   {c:"Message & présentation", d:["Pas de message.","Message en espagnol ou incomplet.","Message correct en français.","Message personnel, soigné et décoré."]}
+  ]},
+/* ---------- 2e TRIMESTRE ---------- */
+{ id:"cercle", n:4, tri:2, mois:"Janvier", moisN:1, col:"#f2b134", col2:"#e8553d", seances:2,
+  titre:"Le cercle chromatique", sous:"Couleurs primaires, secondaires & mélanges",
+  explication:"Il existe trois <b>couleurs primaires</b> : le <b>rouge</b> (magenta), le <b>jaune</b> et le <b>bleu</b> (cyan). On ne peut pas les fabriquer. En les mélangeant deux par deux, on obtient les <b>couleurs secondaires</b> : orange, vert et violet. Le <b>cercle chromatique</b> range toutes ces couleurs en rond, comme un arc-en-ciel qui se mord la queue. Les couleurs face à face sont <b>complémentaires</b>.",
+  artiste:{nom:"Johannes Itten", ini:"JI", info:"Peintre et professeur suisse (1888-1967) de la célèbre école du Bauhaus. Il a dessiné un cercle de 12 couleurs que les artistes utilisent encore aujourd’hui.", q:"Celui qui veut devenir maître de la couleur doit voir, sentir et vivre chaque couleur."},
+  objectifs:["Identifier les couleurs primaires et secondaires","Fabriquer des couleurs par mélange","Ordonner les couleurs dans un cercle chromatique"],
+  materiel:["La fiche du cercle","Gouache : rouge magenta, jaune, bleu cyan, blanc","Pinceaux n°6 et n°10","Palette ou assiette en carton","Pot d’eau et chiffon"],
+  etapes:["Peins les 3 cases P avec les couleurs primaires : jaune en haut, puis rouge, puis bleu.","Mélange jaune + rouge sur ta palette → orange. Peins la case S entre les deux.","Mélange rouge + bleu → violet. Bleu + jaune → vert.","Pour les cases T (tertiaires), mélange une primaire avec sa voisine secondaire.","Rince ton pinceau entre chaque couleur !","Au centre, écris le nom des 3 primaires en français."],
+  vocab:[["les couleurs primaires","los colores primarios"],["les couleurs secondaires","los colores secundarios"],["mélanger","mezclar"],["le pinceau","el pincel"],["la palette","la paleta"],["complémentaire","complementario"]],
+  idees:["Chanson/comptine des couleurs en français avant de commencer.","Jeu « Le magicien des couleurs » : deviner le résultat avant de mélanger.","Chasse aux couleurs complémentaires dans des œuvres d’art projetées."],
+  astuces:["Toujours ajouter la couleur foncée PETIT À PETIT dans la claire.","Une seule goutte d’eau suffit : la gouache trop liquide bave.","Prévoir 5 minutes de rangement ritualisé (musique de rangement)."],
+  ce:["CE.EPV.2","CE.EPV.3"], saberes:"Colores primarios, secundarios y terciarios; mezclas; círculo cromático.",
+  gab:"cercle",
+  rub:[
+   {c:"Couleurs primaires", d:["Ne reconnaît pas les primaires.","Reconnaît 1 ou 2 primaires.","Identifie et place les 3 primaires.","Les nomme en français et explique qu’on ne peut pas les fabriquer."]},
+   {c:"Mélanges secondaires", d:["Ne réussit pas les mélanges.","Mélanges approximatifs (couleurs sales).","Obtient orange, vert et violet.","Obtient aussi des tertiaires nuancées."]},
+   {c:"Ordre du cercle", d:["Couleurs placées au hasard.","Quelques couleurs bien placées.","Cercle ordonné correctement.","Identifie les complémentaires face à face."]},
+   {c:"Technique & soin", d:["Peinture qui déborde, matériel mal utilisé.","Quelques débordements.","Peinture propre, pinceau rincé.","Application régulière et rangement autonome."]}
+  ]},
+{ id:"hiver", n:5, tri:2, mois:"Janvier", moisN:1, col:"#3b3f8f", col2:"#59a9d8", seances:2,
+  titre:"Paysage d’hiver en camaïeu", sous:"Couleurs froides, plans & horizon",
+  explication:"Un <b>camaïeu</b>, c’est une peinture faite avec plusieurs tons d’une même couleur : du bleu très clair au bleu très foncé. Pour peindre un paysage, on sépare l’image avec la <b>ligne d’horizon</b> : en haut le ciel, en bas la terre. Ce qui est près de nous, au <b>premier plan</b>, est grand et foncé ; ce qui est loin, à l’<b>arrière-plan</b>, est petit et clair.",
+  artiste:{nom:"Claude Monet", ini:"CM", info:"Peintre français (1840-1926), chef des impressionnistes. Il adorait peindre la neige dehors, même par grand froid ! Pour lui, la neige n’était jamais blanche : elle était bleue, violette, rose…", q:"La couleur est mon obsession quotidienne, ma joie et mon tourment."},
+  objectifs:["Utiliser une gamme de couleurs froides","Réaliser un camaïeu (du clair au foncé)","Organiser un paysage en plans"],
+  materiel:["La fiche-paysage","Gouache bleue, blanche, un peu de violet","Pinceaux plats et fins","Éponge","Gros sel ou coton (optionnel)"],
+  etapes:["Repère la ligne d’horizon sur ta fiche.","Peins le ciel avec du bleu très clair (beaucoup de blanc).","Peins des montagnes au loin avec un bleu un peu plus foncé.","Au premier plan, peins des sapins ou une maison avec le bleu le plus foncé.","Avec l’éponge, tamponne la neige blanche sur le sol et dans le ciel.","Bonus : saupoudre du gros sel sur la peinture humide pour l’effet givre."],
+  vocab:[["le paysage","el paisaje"],["l’horizon","el horizonte"],["le premier plan","el primer plano"],["l’arrière-plan","el fondo"],["clair / foncé","claro / oscuro"],["le camaïeu","la gama monocroma"]],
+  idees:["Observer par la fenêtre le paysage du collège et repérer les plans.","Comparer avec un paysage d’été en couleurs chaudes (lien avec la planche 1).","Musique d’hiver pendant la peinture (Vivaldi, « L’Hiver »)."],
+  astuces:["Préparer en amont 4 petits pots du clair au foncé pour chaque table.","Peindre du clair vers le foncé, et du fond vers le devant.","Les élèves qui finissent tôt peuvent ajouter des animaux en silhouette."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3"], saberes:"Gamas cromáticas frías; valor (claro-oscuro); planos y horizonte.",
+  gab:"hiver",
+  rub:[
+   {c:"Couleurs froides & camaïeu", d:["Couleurs choisies au hasard.","Couleurs froides sans dégradé.","Au moins 3 tons de bleu du clair au foncé.","Camaïeu riche et nuancé."]},
+   {c:"Plans & horizon", d:["Pas de ligne d’horizon.","Horizon présent, plans confus.","Premier plan et arrière-plan distincts.","Profondeur réussie (taille et valeur)."]},
+   {c:"Technique de peinture", d:["Peinture trop liquide ou épaisse.","Technique irrégulière.","Peinture couvrante et maîtrisée.","Utilise plusieurs outils (éponge, sel…) à bon escient."]},
+   {c:"Atmosphère & expression", d:["Le paysage ne transmet rien.","On reconnaît un paysage.","On ressent le froid de l’hiver.","Atmosphère très expressive et personnelle."]}
+  ]},
+{ id:"masques", n:6, tri:2, mois:"Février", moisN:2, col:"#7b5ea7", col2:"#f2b134", seances:2,
+  titre:"Masques de Carnaval", sous:"Symétrie, textures & collage",
+  explication:"Au <b>Carnaval</b>, on se déguise et on porte des masques. Un masque est souvent <b>symétrique</b> : la partie gauche ressemble à la partie droite. On peut lui donner du relief et des <b>textures</b> avec des plumes, du papier froissé, des paillettes, du tissu… Chaque masque raconte un <b>personnage</b> : un roi, un animal, un monstre rigolo…",
+  artiste:{nom:"Les carnavals du monde", ini:"🎭", info:"À Venise (Italie), les masques sont dorés et élégants. À Dunkerque (France), on se déguise en couleurs vives. En Aragon aussi, il y a des carnavals traditionnels très anciens avec des personnages masqués !", q:"Derrière un masque, on peut devenir qui on veut."},
+  objectifs:["Appliquer la symétrie à une création","Explorer les textures et les matériaux","Inventer et présenter un personnage"],
+  materiel:["Le gabarit de masque imprimé sur bristol","Ciseaux, colle, élastique ou bâton","Papiers de couleur, plumes, paillettes, laine","Feutres et pastels gras","Perforatrice"],
+  etapes:["Découpe le masque et les trous des yeux (avec l’aide de l’adulte).","Imagine ton personnage : animal ? roi ? monstre ? Dessine ton idée sur un brouillon.","Décore une moitié du masque, puis fais pareil sur l’autre moitié (symétrie !).","Ajoute des textures : plumes, papier froissé, laine, paillettes.","Perfore les côtés et attache l’élastique.","Présente ton masque en français : « Je suis… J’ai… »"],
+  vocab:[["le masque","la máscara"],["le carnaval","el carnaval"],["la plume","la pluma"],["la texture","la textura"],["lisse / rugueux","liso / rugoso"],["le personnage","el personaje"]],
+  idees:["Défilé de masques dans le patio pour le Carnaval de l’école.","Galerie photo des masques avec une fiche « carte d’identité du personnage ».","Petit théâtre : chaque personnage dit une phrase en français."],
+  astuces:["Préparer une « boîte à textures » collective pour chaque table.","Colle liquide pour plumes et laine ; bâton de colle pour le papier.","Imprimer le gabarit sur papier épais (bristol 180 g)."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3","CE.EPV.4"], saberes:"Simetría; texturas táctiles y visuales; collage; manifestaciones culturales (carnaval).",
+  gab:"masque",
+  rub:[
+   {c:"Symétrie", d:["Les deux moitiés sont très différentes.","Symétrie approximative.","Masque symétrique.","Symétrie précise même dans les détails."]},
+   {c:"Textures & matériaux", d:["Un seul matériau.","2 matériaux sans intention.","Plusieurs textures bien choisies.","Textures variées qui renforcent le personnage."]},
+   {c:"Personnage & originalité", d:["Pas de personnage reconnaissable.","Personnage simple.","Personnage clair et original.","Personnage très original et détaillé."]},
+   {c:"Présentation orale (FR)", d:["Ne présente pas son masque.","Présente avec beaucoup d’aide.","Présente avec 2 phrases en français.","Présentation fluide et créative en français."]}
+  ]},
+{ id:"arcimboldo", n:7, tri:2, mois:"Février", moisN:2, col:"#5e9e4a", col2:"#e8553d", seances:2,
+  titre:"Portrait gourmand", sous:"À la manière d’Arcimboldo : le visage en fruits et légumes",
+  explication:"Un <b>portrait</b> représente le visage d’une personne. Au lieu de dessiner des yeux, un nez et une bouche normaux, on va les remplacer par des <b>fruits, des légumes ou des objets</b> : une poire pour le nez, des cerises pour les yeux, une banane pour la bouche… C’est un <b>portrait composé</b>, un vrai jeu d’imagination !",
+  artiste:{nom:"Giuseppe Arcimboldo", ini:"GA", info:"Peintre italien (1526-1593) qui travaillait pour des empereurs. Il peignait des visages entièrement faits de fruits, de fleurs, de poissons ou de livres. De loin c’est un visage, de près c’est un panier de fruits !", q:"Regarde bien… ce n’est pas un nez, c’est une poire !"},
+  objectifs:["Connaître les proportions de base du visage","Composer une image avec des éléments réels","Développer l’imagination et l’humour"],
+  materiel:["La fiche-visage","Catalogues et prospectus de supermarché","Ciseaux et colle","Crayons de couleur ou pastels","Feutre noir fin"],
+  etapes:["Observe les lignes-guides : les yeux sont au milieu du visage !","Cherche dans les catalogues des fruits et légumes pour chaque partie du visage.","Découpe-les et pose-les sans coller pour tester.","Quand tu es content·e de ta composition, colle.","Complète en dessinant : cheveux en feuilles, chapeau en fruit…","Donne un nom amusant à ton portrait (ex. « Monsieur Potiron »)."],
+  vocab:[["le portrait","el retrato"],["le visage","la cara"],["les yeux","los ojos"],["le nez","la nariz"],["la bouche","la boca"],["les fruits et légumes","las frutas y verduras"]],
+  idees:["Version dessinée pour ceux qui préfèrent ne pas découper.","Exposer les portraits comme une « galerie de la royauté gourmande ».","Lien avec Sciences : classer fruits/légumes, saisons."],
+  astuces:["Demander aux familles des prospectus une semaine avant.","Limiter à 10 min la recherche dans les catalogues (minuteur visible).","Montrer les proportions avec un élève volontaire ou un miroir."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3"], saberes:"El retrato; proporciones del rostro; collage; obra de artistas.",
+  gab:"visage",
+  rub:[
+   {c:"Proportions du visage", d:["Éléments placés au hasard.","Quelques éléments bien placés.","Yeux, nez, bouche bien placés.","Proportions justes et expression du visage."]},
+   {c:"Collage / dessin d’éléments", d:["Peu d’éléments utilisés.","Éléments collés sans organisation.","Composition claire avec plusieurs éléments.","Éléments choisis avec humour et précision."]},
+   {c:"Imagination", d:["Copie l’exemple.","Petites variations.","Portrait personnel et créatif.","Portrait très inventif avec un titre original."]},
+   {c:"Soin & finition", d:["Inachevé, colle qui déborde.","Finition irrégulière.","Travail propre et terminé.","Finition remarquable et détails dessinés."]}
+  ]},
+{ id:"kandinsky", n:8, tri:2, mois:"Mars", moisN:3, col:"#e8553d", col2:"#3b3f8f", seances:2,
+  titre:"Les cercles de Kandinsky", sous:"Cercles concentriques, contrastes & émotions",
+  explication:"Des <b>cercles concentriques</b> sont des cercles les uns dans les autres, qui ont le même centre, comme les ronds dans l’eau. En choisissant des couleurs très différentes à côté (jaune et violet, rouge et vert…), on crée des <b>contrastes</b>. Chaque couleur peut exprimer une <b>émotion</b> : le jaune est joyeux, le bleu est calme, le rouge est énergique…",
+  artiste:{nom:"Vassily Kandinsky", ini:"VK", info:"Peintre russe (1866-1944) qui a vécu en Allemagne et en France. Il est l’un des premiers artistes « abstraits » : il ne peignait pas des objets mais des formes et des couleurs. Pour lui, les couleurs faisaient de la musique !", q:"La couleur est la touche, l’œil le marteau, l’âme le piano."},
+  objectifs:["Tracer des cercles concentriques","Associer couleurs et émotions","Participer à une œuvre collective"],
+  materiel:["La fiche quadrillée (12 carrés)","Pastels gras ou gouache","Compas pour enfants ou gabarits ronds (bouchons, verres)","Ciseaux et colle pour l’œuvre collective"],
+  etapes:["Dans chaque carré, trace un petit cercle au centre.","Autour, trace un cercle plus grand, puis un autre… (3 ou 4 cercles).","Colorie chaque anneau d’une couleur différente : cherche les contrastes !","Colorie le fond du carré avec une couleur qui contraste avec l’anneau extérieur.","Choisis ton plus beau carré et écris l’émotion qu’il te donne.","Toute la classe découpe 1 carré : on assemble une grande fresque collective !"],
+  vocab:[["le cercle concentrique","el círculo concéntrico"],["le centre","el centro"],["l’anneau","el anillo"],["l’émotion","la emoción"],["joyeux / calme","alegre / tranquilo"],["abstrait","abstracto"]],
+  idees:["Peindre en écoutant de la musique : lente → couleurs calmes, rapide → couleurs vives.","Fresque collective des 3 classes de 3º dans le couloir.","Version recyclage : cercles en bouchons et capsules."],
+  astuces:["Les pastels gras donnent un résultat très lumineux et sans attente de séchage.","Proposer des gabarits ronds aux élèves qui ont du mal avec le compas (DUA).","Afficher un « dictionnaire des émotions-couleurs » au tableau."],
+  ce:["CE.EPV.1","CE.EPV.3","CE.EPV.4"], saberes:"Línea y forma; contraste de color; arte abstracto; producción colectiva.",
+  gab:"kandinsky",
+  rub:[
+   {c:"Cercles concentriques", d:["Pas de cercles concentriques.","Cercles irréguliers ou décentrés.","Cercles concentriques réussis.","Cercles précis et rythmés."]},
+   {c:"Contrastes de couleurs", d:["Couleurs proches, peu de contraste.","Quelques contrastes.","Contrastes forts et voulus.","Contrastes variés et harmonieux."]},
+   {c:"Couleur & émotion", d:["Ne relie pas couleur et émotion.","Nomme une émotion avec aide.","Associe une émotion à ses couleurs.","Explique son choix en français."]},
+   {c:"Travail collectif", d:["Ne participe pas.","Participe avec des rappels.","Participe et respecte le travail des autres.","Moteur du groupe, aide et propose."]}
+  ]},
+{ id:"goya", n:9, tri:2, mois:"Mars", moisN:3, col:"#2b2433", col2:"#f2b134", seances:2,
+  titre:"Goya, peintre d’Aragon", sous:"Lumière & ombre : du blanc au noir",
+  explication:"Quand la lumière éclaire un objet, une partie est <b>éclairée</b> (claire) et l’autre est dans l’<b>ombre</b> (foncée). Entre les deux, il y a plein de gris : c’est le <b>dégradé</b>. Les artistes appellent ce jeu le <b>clair-obscur</b>. Avec un simple crayon, en appuyant plus ou moins fort, on peut faire « sortir » un objet de la feuille comme s’il était en 3D !",
+  artiste:{nom:"Francisco de Goya", ini:"FG", info:"Grand peintre né en 1746 à Fuendetodos, un petit village près de Saragosse, en Aragon ! Il a été le peintre du roi d’Espagne. Il a peint des fêtes colorées mais aussi des œuvres très sombres où la lumière et l’ombre racontent des histoires.", q:"L’imagination, unie à la raison, est la mère des arts."},
+  objectifs:["Connaître un artiste du patrimoine aragonais","Réaliser une échelle de valeurs (du blanc au noir)","Représenter lumière et ombre sur un volume"],
+  materiel:["La fiche « lumière et ombre »","Crayons à papier HB et 4B (ou 6B)","Fusain et estompe (ou coton)","Gomme","Une lampe de poche et une pomme pour observer"],
+  etapes:["Observe : la maîtresse éclaire une pomme avec une lampe. Où est l’ombre ?","Remplis l’échelle de valeurs : case 1 blanche, case 6 noire, et les gris entre les deux.","Dessine une sphère (ou une pomme) dans le cadre.","Repère le soleil sur ta fiche : le côté de la sphère vers le soleil reste clair.","Ombre l’autre côté en appuyant de plus en plus fort, puis estompe avec le doigt ou le coton.","Dessine l’ombre portée sur le sol, du côté opposé au soleil."],
+  vocab:[["la lumière","la luz"],["l’ombre","la sombra"],["le dégradé","el degradado"],["le clair-obscur","el claroscuro"],["appuyer fort / doucement","apretar fuerte / suave"],["l’ombre portée","la sombra proyectada"]],
+  idees:["Découvrir Fuendetodos et le musée Goya de Saragosse en images.","Jeu d’ombres chinoises avec les mains et la lampe.","Comparer une œuvre lumineuse et une œuvre sombre de Goya : quelles émotions ?"],
+  astuces:["Fixer la feuille avec du ruban adhésif pour éviter les taches de fusain.","Une feuille de brouillon sous la main pour ne pas frotter le dessin.","Lingettes à disposition : le fusain salit beaucoup les doigts !"],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3"], saberes:"Patrimonio artístico aragonés; luz y sombra; valor tonal; volumen.",
+  gab:"goya",
+  rub:[
+   {c:"Échelle de valeurs", d:["Échelle non réalisée.","Moins de 4 valeurs distinctes.","6 valeurs du blanc au noir.","Dégradé régulier et très nuancé."]},
+   {c:"Lumière & ombre", d:["Pas de différence clair/foncé.","Ombre placée au hasard.","Ombre cohérente avec la source de lumière.","Volume convaincant avec ombre portée."]},
+   {c:"Connaissance de Goya", d:["Ne sait pas qui est Goya.","Se souvient de son nom.","Sait qu’il est aragonais et peintre du roi.","Raconte des éléments de sa vie et de son œuvre en français."]},
+   {c:"Soin & matériel", d:["Feuille très sale ou froissée.","Taches fréquentes.","Travail propre.","Maîtrise parfaite du fusain et de l’estompe."]}
+  ]},
+/* ---------- 3e TRIMESTRE ---------- */
+{ id:"matisse", n:10, tri:3, mois:"Avril", moisN:4, col:"#f2b134", col2:"#1f8a8a", seances:2,
+  titre:"Les papiers découpés de Matisse", sous:"Formes organiques & dessiner avec des ciseaux",
+  explication:"Il y a deux grandes familles de formes : les <b>formes géométriques</b> (carré, triangle…) et les <b>formes organiques</b>, qui ressemblent à la nature : feuilles, algues, coquillages, nuages… Elles sont souples, arrondies, irrégulières. Aujourd’hui, on va <b>dessiner directement avec les ciseaux</b>, sans crayon, dans du papier coloré !",
+  artiste:{nom:"Henri Matisse", ini:"HM", info:"Peintre français (1869-1954). À la fin de sa vie, malade, il ne pouvait plus peindre debout. Alors il a découpé de grandes formes dans du papier peint à la gouache : il disait qu’il « dessinait avec des ciseaux » !", q:"Il faut regarder toute la vie avec des yeux d’enfants."},
+  objectifs:["Distinguer formes géométriques et organiques","Découper librement des formes","Composer en équilibrant formes et couleurs"],
+  materiel:["La fiche-cadre (fond)","Papiers colorés (ou papiers peints à la gouache la séance précédente)","Ciseaux","Colle en bâton","Musique douce"],
+  etapes:["Observe les formes de la nature : feuilles, algues, étoiles de mer…","Choisis 3 ou 4 couleurs de papier qui vont bien ensemble.","Découpe directement, sans crayon, au moins 6 formes organiques.","Garde aussi les « restes » : ce sont des formes négatives, très jolies !","Dispose tes formes sur le cadre, change de place jusqu’à ce que ce soit équilibré.","Colle et donne un titre poétique à ton œuvre."],
+  vocab:[["la forme organique","la forma orgánica"],["la forme géométrique","la forma geométrica"],["les ciseaux","las tijeras"],["coller","pegar"],["l’algue","el alga"],["équilibré","equilibrado"]],
+  idees:["Grande fresque marine collective « Le lagon des 3º ».","Peindre ses propres papiers à la gouache en séance 1.","Jeu : forme positive / forme négative en noir et blanc."],
+  astuces:["Interdire le crayon : ça libère le geste !","Une boîte à chutes par table : rien ne se jette.","Prendre une photo avant de coller pour comparer plusieurs compositions."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3"], saberes:"Formas orgánicas y geométricas; collage; composición; obra de artistas.",
+  gab:"matisse",
+  rub:[
+   {c:"Formes organiques", d:["Uniquement des formes géométriques.","Quelques formes organiques.","6 formes organiques variées.","Formes organiques fluides et expressives."]},
+   {c:"Découpage libre", d:["Ne découpe pas sans crayon.","Découpage hésitant.","Découpage libre et assuré.","Utilise aussi les formes négatives."]},
+   {c:"Composition & couleurs", d:["Formes entassées ou isolées.","Composition déséquilibrée.","Composition équilibrée et harmonieuse.","Composition dynamique avec rythme et contraste."]},
+   {c:"Soin & titre", d:["Inachevé, sans titre.","Collage irrégulier.","Travail propre avec titre.","Titre poétique et finition parfaite."]}
+  ]},
+{ id:"mondrian", n:11, tri:3, mois:"Avril", moisN:4, col:"#e8553d", col2:"#3b3f8f", seances:1,
+  titre:"Lignes & couleurs de Mondrian", sous:"Lignes horizontales, verticales & couleurs primaires",
+  explication:"Une <b>ligne horizontale</b> est couchée comme l’horizon. Une <b>ligne verticale</b> est debout comme un arbre. En croisant des lignes noires horizontales et verticales, on crée des <b>rectangles</b> et des <b>carrés</b>. On en colorie quelques-uns avec les <b>couleurs primaires</b> (rouge, jaune, bleu) et on laisse les autres blancs. C’est simple… mais il faut trouver le bon <b>équilibre</b> !",
+  artiste:{nom:"Piet Mondrian", ini:"PM", info:"Peintre néerlandais (1872-1944) qui a vécu à Paris. Il a peu à peu simplifié ses tableaux jusqu’à n’utiliser que des lignes noires droites et les trois couleurs primaires, avec du blanc.", q:"L’art est plus haut que la réalité."},
+  objectifs:["Tracer des lignes droites à la règle","Réinvestir les couleurs primaires","Rechercher l’équilibre d’une composition"],
+  materiel:["La fiche-cadre avec repères","Règle de 30 cm","Feutre noir épais","Feutres ou gouache rouge, jaune, bleu"],
+  etapes:["Avec la règle, trace 3 ou 4 lignes verticales d’un bord à l’autre.","Trace 3 ou 4 lignes horizontales. Certaines peuvent s’arrêter sur une autre ligne.","Repasse les lignes au feutre noir épais.","Colorie 4 ou 5 cases seulement : rouge, jaune et bleu.","Laisse les autres cases blanches : le blanc respire !","Recule et observe : ton tableau est-il équilibré ?"],
+  vocab:[["la ligne horizontale","la línea horizontal"],["la ligne verticale","la línea vertical"],["la règle","la regla"],["le rectangle","el rectángulo"],["l’équilibre","el equilibrio"]],
+  idees:["Lien avec les maths : compter les rectangles et les carrés.","Version 3D : décorer une boîte de mouchoirs ou un pot à crayons.","Mondrian géant avec du ruban adhésif noir sur une vitre."],
+  astuces:["Tenir la règle avec la main « en araignée » (doigts écartés).","Feutre noir en dernier pour éviter les bavures.","Rappeler que moins de couleurs = plus d’impact."],
+  ce:["CE.EPV.1","CE.EPV.3"], saberes:"Línea horizontal y vertical; uso de la regla; colores primarios; composición.",
+  gab:"mondrian",
+  rub:[
+   {c:"Lignes droites", d:["Lignes tracées à main levée.","Lignes à la règle irrégulières.","Lignes droites horizontales et verticales.","Lignes précises et épaisseur maîtrisée."]},
+   {c:"Couleurs primaires", d:["Couleurs non primaires.","Primaires mélangées à d’autres.","Uniquement rouge, jaune, bleu + blanc.","Nomme et justifie ses choix en français."]},
+   {c:"Équilibre", d:["Tout est colorié ou rien.","Composition déséquilibrée.","Composition équilibrée.","Équilibre et rythme très réussis."]},
+   {c:"Soin", d:["Débordements nombreux.","Quelques débordements.","Travail propre.","Finition impeccable."]}
+  ]},
+{ id:"azulejos", n:12, tri:3, mois:"Mai", moisN:5, col:"#1f8a8a", col2:"#7b5ea7", seances:2,
+  titre:"Azulejos mudéjars de Teruel", sous:"Motif, répétition & rotation : le patrimoine aragonais",
+  explication:"À <b>Teruel</b>, en Aragon, les tours des églises sont décorées de briques et de <b>carreaux de céramique</b> verts et blancs : c’est l’art <b>mudéjar</b>, inscrit au patrimoine mondial de l’UNESCO. Les artisans créaient un <b>motif</b> sur un carreau, puis le <b>répétaient</b> et le faisaient <b>tourner</b> pour couvrir de grands murs avec des dessins géométriques magnifiques.",
+  artiste:{nom:"Les artisans mudéjars", ini:"✦", info:"Entre le XIIe et le XVIIe siècle, des artisans musulmans, chrétiens et juifs ont travaillé ensemble en Aragon. Ils ont créé un style unique mélangeant la brique, la céramique et la géométrie. On peut l’admirer à Teruel, Saragosse, Calatayud…", q:"Un petit carreau, répété mille fois, devient un grand trésor."},
+  objectifs:["Découvrir le patrimoine artistique aragonais","Créer un motif géométrique","Comprendre la répétition et la rotation"],
+  materiel:["La fiche-carreau","Crayon, règle, gomme","Feutres vert, blanc (crayon blanc), violet/brun, noir","Ciseaux (pour le pavage collectif)"],
+  etapes:["Observe des photos des tours de Teruel : quelles formes vois-tu ?","Dans le grand carré, utilise les lignes-guides pour tracer un motif : étoile, losange, triangles…","Colorie avec les couleurs du mudéjar : vert, blanc, violet foncé ou brun.","Reproduis ton motif dans les 4 petits carrés en le faisant tourner d’un quart de tour à chaque fois.","Observe le nouveau motif qui apparaît au centre !","On assemble tous les carreaux de la classe : un mur mudéjar géant !"],
+  vocab:[["le carreau","el azulejo"],["le motif","el motivo"],["répéter","repetir"],["tourner","girar"],["le patrimoine","el patrimonio"],["la tour","la torre"]],
+  idees:["Fresque collective : « La tour mudéjar des 3º ».","Lien avec les maths : rotation, quart de tour, pavage.","Inviter les familles à partager des photos de monuments d’Aragon."],
+  astuces:["Fournir un papier calque pour reproduire le motif facilement (DUA).","Commencer par un motif très simple (2 triangles) puis complexifier.","Projeter un zoom sur un vrai azulejo pour observer les détails."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3","CE.EPV.4"], saberes:"Patrimonio aragonés (mudéjar); repetición y ritmo; geometría; producción colectiva.",
+  gab:"azulejo",
+  rub:[
+   {c:"Motif géométrique", d:["Pas de motif reconnaissable.","Motif simple et imprécis.","Motif géométrique clair.","Motif complexe et précis."]},
+   {c:"Répétition & rotation", d:["Pas de répétition.","Répétition sans rotation.","Motif répété avec rotation.","Rotation maîtrisée et effet d’ensemble réussi."]},
+   {c:"Patrimoine aragonais", d:["Ne fait pas de lien avec le mudéjar.","Cite Teruel avec aide.","Explique ce qu’est le mudéjar.","Reconnaît le mudéjar dans d’autres monuments."]},
+   {c:"Couleurs & soin", d:["Couleurs au hasard, travail sale.","Couleurs peu cohérentes.","Couleurs mudéjares et travail propre.","Harmonie parfaite et grande précision."]}
+  ]},
+{ id:"miro", n:13, tri:3, mois:"Mai", moisN:5, col:"#3b3f8f", col2:"#e8553d", seances:2,
+  titre:"Les constellations de Miró", sous:"Symboles, lignes & imagination",
+  explication:"Un <b>symbole</b> est un petit dessin très simple qui représente une idée : une étoile, un œil, une lune, un oiseau. En reliant des symboles par des <b>lignes</b> fines, comme les étoiles d’une <b>constellation</b>, on crée un monde imaginaire. On utilise beaucoup de noir, et quelques taches de couleurs primaires très vives.",
+  artiste:{nom:"Joan Miró", ini:"JM", info:"Artiste espagnol (1893-1983) né à Barcelone, qui a vécu longtemps à Paris. Il a inventé son propre alphabet de symboles : étoiles, yeux, lunes, oiseaux… Ses tableaux ressemblent à des rêves joyeux.", q:"Je travaille comme un jardinier."},
+  objectifs:["Inventer des symboles personnels","Utiliser la ligne comme lien","Créer un univers imaginaire et l’expliquer"],
+  materiel:["La fiche « Mon alphabet de symboles »","Feutre noir fin et épais","Feutres ou gouache : rouge, jaune, bleu, vert","Pastels gras (optionnel)"],
+  etapes:["Dans les 6 cases du haut, invente 6 symboles : une étoile, un œil, un oiseau… à ta façon !","Dans le grand cadre, dessine tes symboles au feutre noir, à différentes tailles.","Relie-les avec des lignes fines, comme une constellation.","Remplis certaines petites formes avec du noir plein.","Ajoute quelques taches de rouge, jaune, bleu ou vert.","Raconte ton monde à un camarade en français."],
+  vocab:[["le symbole","el símbolo"],["l’étoile","la estrella"],["la lune","la luna"],["l’oiseau","el pájaro"],["la constellation","la constelación"],["imaginaire","imaginario"]],
+  idees:["Créer un « dictionnaire des symboles » de la classe.","Version nocturne : feutres blancs sur papier noir.","Lien avec Sciences : les vraies constellations du ciel."],
+  astuces:["Peu de couleur = plus de force : limiter à 4 ou 5 taches.","Le noir en premier, la couleur en dernier.","Affiche de mots en français au tableau pour la présentation orale."],
+  ce:["CE.EPV.1","CE.EPV.3"], saberes:"La línea; el símbolo; arte contemporáneo español; expresión de ideas.",
+  gab:"miro",
+  rub:[
+   {c:"Invention de symboles", d:["Moins de 3 symboles.","Symboles copiés.","6 symboles personnels.","Symboles très originaux et cohérents."]},
+   {c:"Ligne & couleur", d:["Lignes absentes, couleurs partout.","Lignes peu reliées.","Lignes qui relient et couleurs dosées.","Rythme des lignes et taches de couleur maîtrisé."]},
+   {c:"Univers imaginaire", d:["Composition vide.","Univers peu développé.","Univers imaginaire clair.","Univers riche, poétique et surprenant."]},
+   {c:"Expliquer son œuvre (FR)", d:["Ne parle pas de son œuvre.","Quelques mots avec aide.","Explique en phrases simples en français.","Explication riche et vocabulaire précis."]}
+  ]},
+{ id:"landart", n:14, tri:3, mois:"Juin", moisN:6, col:"#5e9e4a", col2:"#f2b134", seances:2,
+  titre:"Land art : l’art dans la nature", sous:"Œuvre collective, éphémère & exposition finale",
+  explication:"Le <b>land art</b>, c’est de l’art fait <b>dans la nature, avec la nature</b> : feuilles, pierres, branches, fleurs tombées… On crée des formes (spirale, cercle, ligne, dégradé de couleurs) directement par terre. L’œuvre est <b>éphémère</b> : le vent ou la pluie la feront disparaître. C’est pourquoi on la <b>photographie</b>. Pour finir l’année, on prépare l’<b>exposition</b> de tout notre travail !",
+  artiste:{nom:"Andy Goldsworthy", ini:"AG", info:"Artiste britannique né en 1956. Il crée des œuvres avec des feuilles, de la glace, des pierres ou des branches, sans colle ni outils. Il les photographie avant qu’elles ne disparaissent.", q:"Le mouvement, le changement, la lumière, la croissance et la décomposition sont la vie de la nature."},
+  objectifs:["Créer avec des matériaux naturels","Coopérer dans une œuvre collective","Photographier et exposer (diffusion)"],
+  materiel:["La fiche « Mon plan de land art »","Sacs pour la récolte","Matériaux naturels trouvés au sol (ne rien arracher !)","Tablette ou appareil photo","Panneaux pour l’exposition"],
+  etapes:["Dessine sur ta fiche le plan de l’œuvre de ton équipe : spirale ? cercle ? dégradé ?","Coche les matériaux dont vous avez besoin.","Dans le patio ou au parc, récoltez seulement ce qui est tombé par terre.","Construisez l’œuvre en équipe : chacun a un rôle (récolteur, constructeur, photographe, chef de projet).","Photographiez l’œuvre de plusieurs points de vue.","Préparez l’exposition de fin d’année avec les photos et les planches de l’année."],
+  vocab:[["la nature","la naturaleza"],["la feuille","la hoja"],["la pierre","la piedra"],["la spirale","la espiral"],["éphémère","efímero"],["l’exposition","la exposición"]],
+  idees:["Exposition « Mathilde Arts » de fin d’année ouverte aux familles.","Chaque classe de 3º prépare un coin de l’exposition.","Carnet d’artiste : chaque élève choisit sa planche préférée et explique pourquoi."],
+  astuces:["Règle d’or : on ne prend que ce qui est déjà tombé par terre.","Donner un rôle précis à chaque élève dans l’équipe.","Prévoir un plan B en classe en cas de pluie (land art sur table)."],
+  ce:["CE.EPV.1","CE.EPV.2","CE.EPV.3","CE.EPV.4"], saberes:"Arte en la naturaleza; materiales naturales; obra colectiva; fotografía; difusión (exposición).",
+  gab:"landart",
+  rub:[
+   {c:"Matériaux naturels", d:["Pas de récolte ou matériaux arrachés.","Récolte peu variée.","Matériaux variés et respectueux.","Matériaux choisis pour leurs couleurs et textures."]},
+   {c:"Composition (forme)", d:["Pas de forme reconnaissable.","Forme simple et peu soignée.","Forme claire (spirale, cercle, dégradé).","Composition ambitieuse et esthétique."]},
+   {c:"Travail en équipe", d:["Ne coopère pas.","Coopère avec des rappels.","Assume son rôle dans l’équipe.","Leader positif, écoute et propose."]},
+   {c:"Respect & exposition", d:["Ne respecte pas la nature.","Participe peu à l’exposition.","Respecte la nature et participe à l’exposition.","Présente l’exposition aux familles en français."]}
+  ]}
+];
+
+/* ---------- Traductions espagnoles (affichées en petit) ---------- */
+const ES = {
+ sapin:{t:"El abeto geométrico",s:"Formas geométricas y colores cálidos / fríos",
+  x:"Un abeto se puede construir solo con formas geométricas: triángulos, círculos, rombos… Cada forma se rellena de un color. Los colores cálidos (rojo, naranja, amarillo) recuerdan al fuego y al sol; los fríos (azul, verde, violeta), a la nieve y al hielo. Si ponemos un color cálido junto a uno frío creamos un contraste: ¡salta a la vista!",
+  a:"Artista que vivió en París (1885-1979). Pintaba círculos y formas de todos los colores que parecen bailar. También creó telas, ropa ¡y hasta coches decorados!",q:"Los colores son como música para los ojos.",
+  o:["Reconocer y trazar formas geométricas","Clasificar los colores en cálidos y fríos","Crear contraste en una composición"],
+  m:["La ficha impresa","Lápices de colores y rotuladores","Una regla","Gomets redondos (opcional)","Purpurina o papel dorado para la estrella (opcional)"],
+  e:["Observa el abeto de tu ficha: está hecho de triangulitos.","Elige tu familia: ¿abeto CÁLIDO o abeto FRÍO?","Colorea cada triángulo con un color de tu familia (¡varía los tonos!).","Añade bolas (círculos) con la OTRA familia de colores: es el contraste.","Decora el tronco con rayas y la estrella en amarillo o dorado.","Escribe «Joyeux Noël» con letras geométricas bajo tu abeto."],
+  i:["Abeto gigante colectivo en la puerta de clase: cada alumno colorea un triángulo.","Versión 3D: recortar el abeto y plegarlo en acordeón.","Sustituir los colores por patrones: rayas, lunares, zigzags."],
+  k:["Mostrar un abeto cálido y uno frío en la pizarra antes de empezar.","Rotuladores para superficies grandes, lápices para los detalles.","DUA: preparar formas ya recortadas para quien lo necesite."],
+  r:["Formas geométricas","Colores cálidos / fríos","Contraste y composición","Cuidado y acabado"]},
+ flocons:{t:"Copos de nieve simétricos",s:"Plegado, recorte y simetría",
+  x:"Un copo de nieve siempre tiene seis ramas. Es simétrico: si lo doblamos por la mitad, las dos partes son iguales, como en un espejo. Doblando varias veces un papel redondo y recortando formitas en los bordes conseguimos un copo único: ¡ningún copo es igual a otro!",
+  a:"Un granjero estadounidense apasionado (1865-1931), el primero en fotografiar copos de nieve al microscopio. Fotografió más de 5.000 y nunca encontró dos iguales.",q:"Cada copo es una pequeña obra maestra.",
+  o:["Comprender la simetría axial","Doblar y recortar con precisión","Crear un motivo original y repetitivo"],
+  m:["Folios blancos o papel de seda","Tijeras de punta redonda","Un lápiz","Hilo de lana para colgar","Papel azul oscuro para el fondo"],
+  e:["Recorta el círculo de tu ficha.","Dóblalo por la mitad (semicírculo).","Dóblalo otra vez en tres partes iguales (como un trozo de tarta).","Dibuja a lápiz formitas en los bordes: triángulos, semicírculos, muescas.","Recorta con cuidado las formas (¡no cortes todo el borde!).","Despliega… ¡sorpresa! Pega tu copo sobre el papel azul."],
+  i:["Colgar los copos del techo para que «nieve» en clase.","Comparar los copos: buscar dos iguales (¡imposible!).","Relación con Matemáticas: contar los ejes de simetría."],
+  k:["Hacer una demostración grande del plegado en la pizarra con un A3.","El papel fino (seda, folio) se recorta mucho mejor.","Seguridad: nos movemos con las tijeras cerradas y la punta hacia abajo."],
+  r:["Plegado y recorte","Simetría","Originalidad del motivo","Seguridad y cuidado"]},
+ pointillisme:{t:"Felicitación puntillista",s:"El punto y la mezcla óptica de colores",
+  x:"El puntillismo es una técnica de pintura en la que se hacen miles de puntitos de colores puros, unos junto a otros. De lejos, los ojos mezclan los colores: ¡puntos azules y amarillos juntos parecen verdes! Se llama mezcla óptica. Con esta técnica vas a crear una felicitación para tu familia.",
+  a:"Pintor francés (1859-1891) que inventó el puntillismo. Pasaba meses con un solo cuadro, punto a punto, como un científico de los colores.",q:"La pintura es el arte de ahondar en una superficie.",
+  o:["Descubrir el punto como elemento plástico","Experimentar la mezcla óptica","Hacer una obra para regalar (felicitación)"],
+  m:["La ficha-tarjeta impresa (cartulina si es posible)","Bastoncillos","Témpera (colores primarios + blanco)","Rotuladores de punta redonda","Un lápiz"],
+  e:["Dobla tu tarjeta por la línea de puntos.","A lápiz, dibuja muy suave un motivo sencillo: vela, estrella, muñeco de nieve, bola…","Moja un bastoncillo en témpera y haz puntos juntos dentro del dibujo.","Usa 2 colores juntos para ver la mezcla óptica (azul + amarillo, rojo + amarillo…).","Rellena el fondo con puntos más separados de otro color.","Dentro, escribe tu mensaje en francés y firma."],
+  i:["Probar primero en una tira de papel: «mi muestrario de puntos».","Juego de lejos / de cerca: alejarse 3 metros y observar.","Enviar las tarjetas a una residencia de mayores de Zuera o del barrio."],
+  k:["Un bastoncillo por color para no ensuciar las mezclas.","Poca témpera: un punto = un pequeño «sello».","Sesión 1: motivo + puntos; sesión 2: fondo + mensaje (dejar secar entre medias)."],
+  r:["Técnica del punto","Mezcla óptica","Idea y composición","Mensaje y presentación"]},
+ cercle:{t:"El círculo cromático",s:"Colores primarios, secundarios y mezclas",
+  x:"Hay tres colores primarios: rojo (magenta), amarillo y azul (cian). No se pueden fabricar. Mezclándolos de dos en dos obtenemos los secundarios: naranja, verde y violeta. El círculo cromático ordena todos estos colores en redondo, como un arcoíris que se muerde la cola. Los colores enfrentados son complementarios.",
+  a:"Pintor y profesor suizo (1888-1967) de la famosa escuela Bauhaus. Dibujó un círculo de 12 colores que los artistas siguen usando hoy.",q:"Quien quiera ser maestro del color debe ver, sentir y vivir cada color.",
+  o:["Identificar los colores primarios y secundarios","Fabricar colores mezclando","Ordenar los colores en un círculo cromático"],
+  m:["La ficha del círculo","Témpera: magenta, amarillo, cian y blanco","Pinceles n.º 6 y n.º 10","Paleta o plato de cartón","Bote de agua y trapo"],
+  e:["Pinta las 3 casillas P con los primarios: amarillo arriba, luego rojo y luego azul.","Mezcla amarillo + rojo en tu paleta → naranja. Pinta la casilla S que hay entre ambos.","Mezcla rojo + azul → violeta. Azul + amarillo → verde.","Para las casillas T (terciarios), mezcla un primario con su secundario vecino.","¡Aclara el pincel entre color y color!","En el centro, escribe en francés el nombre de los 3 primarios."],
+  i:["Canción de los colores en francés antes de empezar.","Juego «El mago de los colores»: adivinar el resultado antes de mezclar.","Buscar colores complementarios en obras de arte proyectadas."],
+  k:["Añadir siempre el color oscuro POCO A POCO al claro.","Basta una gota de agua: la témpera muy líquida se corre.","Reservar 5 minutos de recogida con ritual (música de recoger)."],
+  r:["Colores primarios","Mezclas secundarias","Orden del círculo","Técnica y cuidado"]},
+ hiver:{t:"Paisaje de invierno monocromo",s:"Colores fríos, planos y horizonte",
+  x:"Una pintura monocroma («camaïeu») usa varios tonos de un mismo color: del azul muy claro al azul muy oscuro. Para pintar un paisaje separamos la imagen con la línea del horizonte: arriba el cielo, abajo la tierra. Lo que está cerca, en primer plano, es grande y oscuro; lo que está lejos, al fondo, es pequeño y claro.",
+  a:"Pintor francés (1840-1926), líder de los impresionistas. Le encantaba pintar la nieve al aire libre, ¡incluso con mucho frío! Para él la nieve nunca era blanca: era azul, violeta, rosa…",q:"El color es mi obsesión diaria, mi alegría y mi tormento.",
+  o:["Usar una gama de colores fríos","Hacer una gama monocroma (de claro a oscuro)","Organizar un paisaje en planos"],
+  m:["La ficha-paisaje","Témpera azul, blanca y un poco de violeta","Pinceles planos y finos","Esponja","Sal gorda o algodón (opcional)"],
+  e:["Localiza la línea del horizonte en tu ficha.","Pinta el cielo con azul muy claro (mucho blanco).","Pinta montañas al fondo con un azul un poco más oscuro.","En primer plano, pinta abetos o una casa con el azul más oscuro.","Con la esponja, estampa nieve blanca en el suelo y en el cielo.","Extra: echa sal gorda sobre la pintura húmeda para el efecto escarcha."],
+  i:["Observar por la ventana el paisaje del colegio y localizar los planos.","Comparar con un paisaje de verano en colores cálidos (relación con la lámina 1).","Música de invierno mientras pintan (Vivaldi, «El invierno»)."],
+  k:["Preparar antes 4 botecitos de claro a oscuro para cada mesa.","Pintar de claro a oscuro y del fondo hacia delante.","Quien acabe antes puede añadir animales en silueta."],
+  r:["Colores fríos y gama monocroma","Planos y horizonte","Técnica de pintura","Ambiente y expresión"]},
+ masques:{t:"Máscaras de Carnaval",s:"Simetría, texturas y collage",
+  x:"En Carnaval nos disfrazamos y llevamos máscaras. Una máscara suele ser simétrica: la parte izquierda se parece a la derecha. Podemos darle relieve y texturas con plumas, papel arrugado, purpurina, tela… Cada máscara cuenta un personaje: un rey, un animal, un monstruo divertido…",
+  a:"En Venecia (Italia) las máscaras son doradas y elegantes. En Dunkerque (Francia) la gente se disfraza con colores vivos. ¡En Aragón también hay carnavales tradicionales muy antiguos con personajes enmascarados!",q:"Detrás de una máscara puedes ser quien quieras.",
+  o:["Aplicar la simetría a una creación","Explorar texturas y materiales","Inventar y presentar un personaje"],
+  m:["La plantilla de máscara impresa en cartulina","Tijeras, pegamento, goma elástica o palo","Papeles de colores, plumas, purpurina, lana","Rotuladores y ceras","Perforadora"],
+  e:["Recorta la máscara y los agujeros de los ojos (con ayuda del adulto).","Imagina tu personaje: ¿animal?, ¿rey?, ¿monstruo? Dibuja tu idea en sucio.","Decora una mitad de la máscara y luego haz lo mismo en la otra (¡simetría!).","Añade texturas: plumas, papel arrugado, lana, purpurina.","Perfora los lados y ata la goma.","Presenta tu máscara en francés: «Je suis… J’ai…»"],
+  i:["Desfile de máscaras en el patio en el Carnaval del cole.","Galería de fotos con una «ficha de identidad del personaje».","Pequeño teatro: cada personaje dice una frase en francés."],
+  k:["Preparar una «caja de texturas» común por mesa.","Cola líquida para plumas y lana; barra para el papel.","Imprimir la plantilla en papel grueso (cartulina de 180 g)."],
+  r:["Simetría","Texturas y materiales","Personaje y originalidad","Presentación oral (FR)"]},
+ arcimboldo:{t:"Retrato goloso",s:"Al estilo de Arcimboldo: la cara de frutas y verduras",
+  x:"Un retrato representa la cara de una persona. En vez de dibujar ojos, nariz y boca normales, los vamos a sustituir por frutas, verduras u objetos: una pera para la nariz, cerezas para los ojos, un plátano para la boca… Es un retrato compuesto, ¡un auténtico juego de imaginación!",
+  a:"Pintor italiano (1526-1593) que trabajaba para emperadores. Pintaba caras hechas por completo de frutas, flores, peces o libros. ¡De lejos es una cara y de cerca una cesta de fruta!",q:"Mira bien… ¡no es una nariz, es una pera!",
+  o:["Conocer las proporciones básicas de la cara","Componer una imagen con elementos reales","Desarrollar la imaginación y el humor"],
+  m:["La ficha-cara","Catálogos y folletos de supermercado","Tijeras y pegamento","Lápices de colores o ceras","Rotulador negro fino"],
+  e:["Observa las líneas guía: ¡los ojos están en mitad de la cara!","Busca en los catálogos frutas y verduras para cada parte de la cara.","Recórtalas y colócalas sin pegar para probar.","Cuando te guste la composición, pega.","Completa dibujando: pelo de hojas, sombrero de fruta…","Ponle un nombre divertido a tu retrato (p. ej. «Monsieur Potiron»)."],
+  i:["Versión dibujada para quien prefiera no recortar.","Exponer los retratos como una «galería de la realeza golosa».","Relación con Ciencias: clasificar frutas y verduras, estaciones."],
+  k:["Pedir folletos a las familias una semana antes.","Limitar a 10 min la búsqueda en catálogos (temporizador visible).","Mostrar las proporciones con un voluntario o un espejo."],
+  r:["Proporciones de la cara","Collage / dibujo de elementos","Imaginación","Cuidado y acabado"]},
+ kandinsky:{t:"Los círculos de Kandinsky",s:"Círculos concéntricos, contrastes y emociones",
+  x:"Los círculos concéntricos son círculos unos dentro de otros con el mismo centro, como las ondas en el agua. Si ponemos juntos colores muy distintos (amarillo y violeta, rojo y verde…) creamos contrastes. Cada color puede expresar una emoción: el amarillo es alegre, el azul tranquilo, el rojo enérgico…",
+  a:"Pintor ruso (1866-1944) que vivió en Alemania y Francia. Fue de los primeros artistas «abstractos»: no pintaba objetos sino formas y colores. ¡Para él los colores hacían música!",q:"El color es la tecla, el ojo el martillo, el alma el piano.",
+  o:["Trazar círculos concéntricos","Asociar colores y emociones","Participar en una obra colectiva"],
+  m:["La ficha cuadriculada","Ceras blandas o témpera","Compás infantil o plantillas redondas (tapones, vasos)","Tijeras y pegamento para la obra colectiva"],
+  e:["En cada cuadrado, traza un circulito en el centro.","Alrededor, traza un círculo más grande, y otro… (3 o 4 círculos).","Colorea cada anillo de un color distinto: ¡busca los contrastes!","Colorea el fondo con un color que contraste con el anillo exterior.","Elige tu cuadrado favorito y escribe la emoción que te transmite.","Toda la clase recorta 1 cuadrado: ¡montamos un gran mural colectivo!"],
+  i:["Pintar escuchando música: lenta → colores tranquilos, rápida → colores vivos.","Mural colectivo de los 3 grupos de 3º en el pasillo.","Versión reciclaje: círculos con tapones y chapas."],
+  k:["Las ceras blandas dan un resultado muy luminoso y no hay que esperar a que sequen.","Ofrecer plantillas redondas a quien le cueste el compás (DUA).","Colgar un «diccionario de emociones-colores» en la pizarra."],
+  r:["Círculos concéntricos","Contrastes de color","Color y emoción","Trabajo colectivo"]},
+ goya:{t:"Goya, pintor de Aragón",s:"Luz y sombra: del blanco al negro",
+  x:"Cuando la luz ilumina un objeto, una parte queda iluminada (clara) y la otra en sombra (oscura). Entre ambas hay muchos grises: es el degradado. Los artistas llaman a este juego claroscuro. ¡Con un simple lápiz, apretando más o menos, podemos hacer que un objeto «salga» del papel como si fuera 3D!",
+  a:"Gran pintor nacido en 1746 en Fuendetodos, un pueblecito cerca de Zaragoza, ¡en Aragón! Fue pintor del rey de España. Pintó fiestas llenas de color pero también obras muy oscuras en las que la luz y la sombra cuentan historias.",q:"La fantasía, unida con la razón, es madre de las artes.",
+  o:["Conocer a un artista del patrimonio aragonés","Hacer una escala de valores (del blanco al negro)","Representar luz y sombra en un volumen"],
+  m:["La ficha «luz y sombra»","Lápices de grafito HB y 4B (o 6B)","Carboncillo y difumino (o algodón)","Goma","Una linterna y una manzana para observar"],
+  e:["Observa: la maestra ilumina una manzana con una linterna. ¿Dónde está la sombra?","Completa la escala de valores: casilla 1 blanca, casilla 6 negra y los grises entre medias.","Dibuja una esfera (o una manzana) en el marco.","Localiza el sol en tu ficha: el lado de la esfera que mira al sol queda claro.","Sombrea el otro lado apretando cada vez más y luego difumina con el dedo o el algodón.","Dibuja la sombra proyectada en el suelo, en el lado contrario al sol."],
+  i:["Descubrir Fuendetodos y el Museo Goya de Zaragoza en imágenes.","Juego de sombras chinescas con las manos y la linterna.","Comparar una obra luminosa y una oscura de Goya: ¿qué emociones transmiten?"],
+  k:["Sujetar la hoja con cinta adhesiva para evitar manchas de carboncillo.","Un folio bajo la mano para no frotar el dibujo.","Toallitas a mano: ¡el carboncillo mancha mucho los dedos!"],
+  r:["Escala de valores","Luz y sombra","Conocimiento de Goya","Cuidado y material"]},
+ matisse:{t:"Los papeles recortados de Matisse",s:"Formas orgánicas y dibujar con tijeras",
+  x:"Hay dos grandes familias de formas: las geométricas (cuadrado, triángulo…) y las orgánicas, que se parecen a la naturaleza: hojas, algas, conchas, nubes… Son flexibles, redondeadas e irregulares. Hoy vamos a dibujar directamente con las tijeras, sin lápiz, ¡en papel de colores!",
+  a:"Pintor francés (1869-1954). Al final de su vida, enfermo, ya no podía pintar de pie. Entonces recortó grandes formas en papel pintado con témpera: ¡decía que «dibujaba con tijeras»!",q:"Hay que mirar toda la vida con ojos de niño.",
+  o:["Distinguir formas geométricas y orgánicas","Recortar formas libremente","Componer equilibrando formas y colores"],
+  m:["La ficha-marco (fondo)","Papeles de colores (o pintados con témpera en la sesión anterior)","Tijeras","Pegamento de barra","Música suave"],
+  e:["Observa las formas de la naturaleza: hojas, algas, estrellas de mar…","Elige 3 o 4 colores de papel que combinen bien.","Recorta directamente, sin lápiz, al menos 6 formas orgánicas.","Guarda también los «restos»: son formas negativas ¡muy bonitas!","Coloca tus formas en el marco y muévelas hasta que quede equilibrado.","Pega y ponle a tu obra un título poético."],
+  i:["Gran mural marino colectivo «La laguna de 3º».","Pintar sus propios papeles con témpera en la sesión 1.","Juego: forma positiva / forma negativa en blanco y negro."],
+  k:["Prohibido el lápiz: ¡libera el gesto!","Una caja de recortes por mesa: no se tira nada.","Hacer una foto antes de pegar para comparar varias composiciones."],
+  r:["Formas orgánicas","Recorte libre","Composición y colores","Cuidado y título"]},
+ mondrian:{t:"Líneas y colores de Mondrian",s:"Líneas horizontales, verticales y colores primarios",
+  x:"Una línea horizontal está tumbada como el horizonte. Una línea vertical está de pie como un árbol. Cruzando líneas negras horizontales y verticales creamos rectángulos y cuadrados. Coloreamos algunos con los primarios (rojo, amarillo, azul) y dejamos los demás en blanco. Es sencillo… ¡pero hay que encontrar el equilibrio!",
+  a:"Pintor neerlandés (1872-1944) que vivió en París. Fue simplificando sus cuadros hasta usar solo líneas negras rectas, los tres colores primarios y el blanco.",q:"El arte está por encima de la realidad.",
+  o:["Trazar líneas rectas con regla","Aplicar los colores primarios","Buscar el equilibrio de una composición"],
+  m:["La ficha-marco con marcas","Regla de 30 cm","Rotulador negro grueso","Rotuladores o témpera roja, amarilla y azul"],
+  e:["Con la regla, traza 3 o 4 líneas verticales de borde a borde.","Traza 3 o 4 líneas horizontales. Algunas pueden pararse en otra línea.","Repasa las líneas con rotulador negro grueso.","Colorea solo 4 o 5 casillas: rojo, amarillo y azul.","Deja las demás en blanco: ¡el blanco respira!","Aléjate y observa: ¿tu cuadro está equilibrado?"],
+  i:["Relación con Matemáticas: contar rectángulos y cuadrados.","Versión 3D: decorar una caja de pañuelos o un bote de lápices.","Mondrian gigante con cinta adhesiva negra en un cristal."],
+  k:["Sujetar la regla con la mano «en araña» (dedos abiertos).","El rotulador negro al final para evitar manchas.","Recordar que menos colores = más impacto."],
+  r:["Líneas rectas","Colores primarios","Equilibrio","Cuidado"]},
+ azulejos:{t:"Azulejos mudéjares de Teruel",s:"Motivo, repetición y giro: el patrimonio aragonés",
+  x:"En Teruel, en Aragón, las torres de las iglesias están decoradas con ladrillos y azulejos de cerámica verdes y blancos: es el arte mudéjar, Patrimonio Mundial de la UNESCO. Los artesanos creaban un motivo en un azulejo y luego lo repetían y lo giraban para cubrir grandes muros con dibujos geométricos preciosos.",
+  a:"Entre los siglos XII y XVII, artesanos musulmanes, cristianos y judíos trabajaron juntos en Aragón. Crearon un estilo único que mezcla ladrillo, cerámica y geometría. Se puede admirar en Teruel, Zaragoza, Calatayud…",q:"Un pequeño azulejo, repetido mil veces, se convierte en un gran tesoro.",
+  o:["Descubrir el patrimonio artístico aragonés","Crear un motivo geométrico","Comprender la repetición y el giro"],
+  m:["La ficha-azulejo","Lápiz, regla y goma","Rotuladores verde, blanco (lápiz blanco), violeta/marrón y negro","Tijeras (para el mosaico colectivo)"],
+  e:["Observa fotos de las torres de Teruel: ¿qué formas ves?","En el cuadrado grande, usa las líneas guía para trazar un motivo: estrella, rombo, triángulos…","Colorea con los colores del mudéjar: verde, blanco, violeta oscuro o marrón.","Reproduce tu motivo en los 4 cuadrados pequeños girándolo un cuarto de vuelta cada vez.","¡Observa el nuevo motivo que aparece en el centro!","Juntamos todos los azulejos de la clase: ¡un muro mudéjar gigante!"],
+  i:["Mural colectivo: «La torre mudéjar de 3º».","Relación con Matemáticas: giro, cuarto de vuelta, teselación.","Invitar a las familias a compartir fotos de monumentos de Aragón."],
+  k:["Dar papel de calco para reproducir el motivo fácilmente (DUA).","Empezar con un motivo muy sencillo (2 triángulos) y luego complicarlo.","Proyectar un zoom de un azulejo real para observar los detalles."],
+  r:["Motivo geométrico","Repetición y giro","Patrimonio aragonés","Colores y cuidado"]},
+ miro:{t:"Las constelaciones de Miró",s:"Símbolos, líneas e imaginación",
+  x:"Un símbolo es un dibujo muy sencillo que representa una idea: una estrella, un ojo, una luna, un pájaro. Uniendo símbolos con líneas finas, como las estrellas de una constelación, creamos un mundo imaginario. Usamos mucho negro y algunas manchas de colores primarios muy vivos.",
+  a:"Artista español (1893-1983) nacido en Barcelona que vivió mucho tiempo en París. Inventó su propio alfabeto de símbolos: estrellas, ojos, lunas, pájaros… Sus cuadros parecen sueños alegres.",q:"Trabajo como un jardinero.",
+  o:["Inventar símbolos propios","Usar la línea como unión","Crear un universo imaginario y explicarlo"],
+  m:["La ficha «Mi alfabeto de símbolos»","Rotulador negro fino y grueso","Rotuladores o témpera: rojo, amarillo, azul y verde","Ceras blandas (opcional)"],
+  e:["En las 6 casillas de arriba, inventa 6 símbolos: una estrella, un ojo, un pájaro… ¡a tu manera!","En el marco grande, dibuja tus símbolos con rotulador negro, de distintos tamaños.","Únelos con líneas finas, como una constelación.","Rellena algunas formas pequeñas de negro.","Añade unas manchas de rojo, amarillo, azul o verde.","Cuéntale tu mundo a un compañero en francés."],
+  i:["Crear un «diccionario de símbolos» de la clase.","Versión nocturna: rotuladores blancos sobre papel negro.","Relación con Ciencias: las constelaciones reales del cielo."],
+  k:["Poco color = más fuerza: limitar a 4 o 5 manchas.","Primero el negro; el color, al final.","Cartel de palabras en francés en la pizarra para la presentación oral."],
+  r:["Invención de símbolos","Línea y color","Universo imaginario","Explicar su obra (FR)"]},
+ landart:{t:"Land art: arte en la naturaleza",s:"Obra colectiva, efímera y exposición final",
+  x:"El land art es arte hecho en la naturaleza y con la naturaleza: hojas, piedras, ramas, flores caídas… Creamos formas (espiral, círculo, línea, degradado de colores) directamente en el suelo. La obra es efímera: el viento o la lluvia la harán desaparecer. Por eso la fotografiamos. Para acabar el curso, ¡preparamos la exposición de todo nuestro trabajo!",
+  a:"Artista británico nacido en 1956. Crea obras con hojas, hielo, piedras o ramas, sin pegamento ni herramientas, y las fotografía antes de que desaparezcan.",q:"El movimiento, el cambio, la luz, el crecimiento y la descomposición son la vida de la naturaleza.",
+  o:["Crear con materiales naturales","Cooperar en una obra colectiva","Fotografiar y exponer (difusión)"],
+  m:["La ficha «Mi plan de land art»","Bolsas para recolectar","Materiales naturales del suelo (¡no arrancar nada!)","Tablet o cámara","Paneles para la exposición"],
+  e:["Dibuja en tu ficha el plan de la obra de tu equipo: ¿espiral?, ¿círculo?, ¿degradado?","Marca los materiales que necesitáis.","En el patio o en el parque, recoged solo lo que está caído en el suelo.","Construid la obra en equipo: cada uno tiene un papel (recolector, constructor, fotógrafo, jefe de proyecto).","Fotografiad la obra desde varios puntos de vista.","Preparad la exposición de fin de curso con las fotos y las láminas del año."],
+  i:["Exposición «Mathilde Arts» de fin de curso abierta a las familias.","Cada grupo de 3º prepara un rincón de la exposición.","Cuaderno de artista: cada alumno elige su lámina favorita y explica por qué."],
+  k:["Regla de oro: solo se coge lo que ya está caído en el suelo.","Dar un papel concreto a cada alumno del equipo.","Tener un plan B en clase si llueve (land art sobre la mesa)."],
+  r:["Materiales naturales","Composición (forma)","Trabajo en equipo","Respeto y exposición"]}
+};
+PLANCHES.forEach(p=>p.es=ES[p.id]);
+const MOIS_ES={"Décembre":"Diciembre","Janvier":"Enero","Février":"Febrero","Mars":"Marzo","Avril":"Abril","Mai":"Mayo","Juin":"Junio"};
+const es=(t,c="")=>t?`<span class="es ${c}">${t}</span>`:"";
+const li2=(fr,esArr)=>fr.map((o,i)=>`<li>${o}${es(esArr&&esArr[i])}</li>`).join("");
+
+const TIPS = [
+  {e:"🎵", t:"Le rituel de rangement", p:"Une chanson en français = 3 minutes pour ranger. Quand la musique s’arrête, tout est propre !", te:"El ritual de recoger", pe:"Una canción en francés = 3 minutos para recoger. Cuando para la música, todo está limpio."},
+  {e:"🧑‍🎨", t:"Les rôles de table", p:"Chaque table a un « chef des pinceaux », un « chef de l’eau » et un « chef du papier ». Rotation chaque semaine.", te:"Los roles de mesa", pe:"Cada mesa tiene un responsable de pinceles, de agua y de papel. Se rotan cada semana."},
+  {e:"🖼️", t:"La galerie du couloir", p:"Exposer chaque planche terminée avec une étiquette : titre, artiste, technique. Les élèves deviennent guides !", te:"La galería del pasillo", pe:"Exponer cada lámina terminada con una cartela: título, artista y técnica. ¡El alumnado hace de guía!"},
+  {e:"💬", t:"Le français en action", p:"Afficher 5 mots-clés par planche au tableau. Les consignes toujours en français, avec gestes et démonstration.", te:"El francés en acción", pe:"Colgar 5 palabras clave por lámina en la pizarra. Las consignas siempre en francés, con gestos y demostración."},
+  {e:"⏱️", t:"La séance type (≈ 1 h)", p:"5’ accroche (œuvre projetée) · 10’ explication + vocabulaire · 35’ création · 5’ rangement · 5’ galerie et autoévaluation.", te:"La sesión tipo (≈ 1 h)", pe:"5’ enganche (obra proyectada) · 10’ explicación + vocabulario · 35’ creación · 5’ recoger · 5’ galería y autoevaluación."},
+  {e:"♿", t:"DUA / Diversité", p:"Gabarits prédécoupés, calques, consignes en images, temps supplémentaire et binômes d’aide.", te:"DUA / Atención a la diversidad", pe:"Plantillas recortadas, papel de calco, consignas con imágenes, tiempo extra y parejas de ayuda."},
+  {e:"🧽", t:"Kit anti-catastrophe", p:"Vieux tee-shirts comme blouses, nappes en plastique, lingettes et un seau d’eau propre par table.", te:"Kit anticatástrofes", pe:"Camisetas viejas como baby, manteles de plástico, toallitas y un cubo de agua limpia por mesa."},
+  {e:"⭐", t:"Le carnet d’artiste", p:"Une pochette par élève pour garder toutes les planches : à la fin de l’année, c’est un vrai portfolio.", te:"El cuaderno de artista", pe:"Una carpeta por alumno para guardar todas las láminas: a final de curso es un auténtico portfolio."},
+  {e:"📸", t:"Photo avant / après", p:"Photographier le travail en cours et fini : ça aide pour l’évaluation et pour montrer la progression aux familles.", te:"Foto antes / después", pe:"Fotografiar el trabajo en proceso y terminado ayuda a evaluar y a mostrar el progreso a las familias."}
+];
+
+/* =========================================================
+   Utilitaires
+   ========================================================= */
+const $ = s => document.querySelector(s);
+const app = $("#app");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const getP = id => PLANCHES.find(p => p.id === id);
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove("show"),2200);}
+function store(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
+function load(k,def){try{const v=localStorage.getItem(k);return v?JSON.parse(v):def}catch(e){return def}}
+function sget(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
+function sset(k,v){try{v===null?sessionStorage.removeItem(k):sessionStorage.setItem(k,v)}catch(e){}}
+
+/* SHA-256 (fonctionne aussi en file:// sans crypto.subtle) */
+function sha256(ascii){
+  function rr(v,a){return (v>>>a)|(v<<(32-a))}
+  const mp=Math.pow, maxWord=mp(2,32); let result="", words=[], i, j;
+  const L=ascii.length*8; const hash=[], k=[]; let pc=0; const isC={};
+  for(let c=2;pc<64;c++){ if(!isC[c]){ for(i=0;i<313;i+=c) isC[i]=c; hash[pc]=(mp(c,.5)*maxWord)|0; k[pc++]=(mp(c,1/3)*maxWord)|0; } }
+  ascii+="\x80"; while(ascii.length%64-56) ascii+="\x00";
+  for(i=0;i<ascii.length;i++){ j=ascii.charCodeAt(i); if(j>>8) return; words[i>>2]|=j<<((3-i)%4)*8; }
+  words[words.length]=((L/maxWord)|0); words[words.length]=(L);
+  let H=hash.slice(0,8);
+  for(j=0;j<words.length;){
+    const w=words.slice(j,j+=16), oldH=H;
+    for(i=0;i<64;i++){
+      const w15=w[i-15], w2=w[i-2], a=H[0], e=H[4];
+      const t1=H[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&H[5])^((~e)&H[6]))+k[i]+(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+      const t2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&H[1])^(a&H[2])^(H[1]&H[2]));
+      H=[(t1+t2)|0].concat(H); H[4]=(H[4]+t1)|0; H.length=8;
+    }
+    H=H.map((x,ix)=>(x+oldH[ix])|0);
+  }
+  for(i=0;i<8;i++) for(j=3;j+1;j--){ const b=(H[i]>>(j*8))&255; result+=((b<16)?0:"")+b.toString(16); }
+  return result;
+}
+const PW_HASH = "c071d87d30ebc9b3526a5b746cde900693a3adb72fc4b8e70ae4afca4e6c8371";
+const isUnlocked = () => sget("ma_unlock")==="1";
+
+let pwCallback=null;
+function requireUnlock(cb, msg){
+  if(isUnlocked()){cb();return}
+  pwCallback=cb;
+  $("#pwMsg").textContent = msg || "Entre le mot de passe pour continuer.";
+  $("#pwErr").textContent=""; $("#pwInput").value="";
+  $("#pwModal").classList.add("open"); setTimeout(()=>$("#pwInput").focus(),60);
+}
+function tryPw(){
+  const v=$("#pwInput").value.trim().toLowerCase();
+  if(sha256(v)===PW_HASH){
+    sset("ma_unlock","1"); $("#pwModal").classList.remove("open");
+    toast("Bienvenue Mathilde ! 🎨"); const cb=pwCallback; pwCallback=null; cb&&cb();
+  } else {
+    $("#pwErr").textContent="Oups ! Mot de passe incorrect.";
+    const b=$("#pwBox"); b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
+  }
+}
+$("#pwOk").onclick=tryPw;
+$("#pwInput").addEventListener("keydown",e=>{if(e.key==="Enter")tryPw()});
+$("#pwCancel").onclick=()=>{$("#pwModal").classList.remove("open");pwCallback=null};
+$("#pwModal").addEventListener("click",e=>{if(e.target.id==="pwModal"){$("#pwModal").classList.remove("open");pwCallback=null}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("#pwModal").classList.remove("open")});
+
+/* =========================================================
+   Illustrations SVG (vignettes artistiques originales)
+   ========================================================= */
+function illus(p){
+  const c=p.col, c2=p.col2, bg="#fffdf8";
+  const wrap = inner => `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><rect width="400" height="300" fill="${bg}"/>${inner}</svg>`;
+  switch(p.id){
+    case "sapin": {
+      let s=""; const cols=["#1f8a8a","#3b3f8f","#59a9d8","#5e9e4a","#7b5ea7"]; const warm=["#e8553d","#f2b134","#e98aa6"];
+      for(let r=0;r<5;r++){ for(let i=0;i<=2*r;i++){ const x0=200-(r+1)*30+i*30, y=50+r*40;
+        const up=i%2===0; const px=200-r*30+(i>>1)*60 - (up?0:0);
+        const cx=200-r*30+Math.floor(i/2)*60 + (up?0:30);
+        const pts = up? `${cx},${y} ${cx-30},${y+40} ${cx+30},${y+40}` : `${cx-30},${y} ${cx+30},${y} ${cx},${y+40}`;
+        s+=`<polygon points="${pts}" fill="${cols[(r+i)%5]}" stroke="#2b2433" stroke-width="2.5" stroke-linejoin="round"/>`;} }
+      for(let k=0;k<7;k++){ s+=`<circle cx="${130+((k*53)%140)}" cy="${110+((k*37)%120)}" r="9" fill="${warm[k%3]}" stroke="#2b2433" stroke-width="2"/>`; }
+      s+=`<rect x="185" y="250" width="30" height="34" fill="#a0673b" stroke="#2b2433" stroke-width="2.5"/><polygon points="200,18 207,36 226,36 211,47 216,65 200,54 184,65 189,47 174,36 193,36" fill="#f2b134" stroke="#2b2433" stroke-width="2.5"/>`;
+      return wrap(`<circle cx="60" cy="60" r="70" fill="#fde4df"/><circle cx="350" cy="250" r="80" fill="#dcefee"/>`+s);
+    }
+    case "flocons": {
+      const flake=(x,y,r,col,sw)=>{let s="";for(let a=0;a<6;a++){const t=a*Math.PI/3;const ex=x+r*Math.cos(t), ey=y+r*Math.sin(t);s+=`<line x1="${x}" y1="${y}" x2="${ex}" y2="${ey}" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`;for(const f of [.5,.75]){const bx=x+r*f*Math.cos(t), by=y+r*f*Math.sin(t);for(const d of [-1,1]){const t2=t+d*Math.PI/4;s+=`<line x1="${bx}" y1="${by}" x2="${bx+r*.25*Math.cos(t2)}" y2="${by+r*.25*Math.sin(t2)}" stroke="${col}" stroke-width="${sw*.7}" stroke-linecap="round"/>`;}}}return s+`<circle cx="${x}" cy="${y}" r="${sw*1.3}" fill="${col}"/>`};
+      return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#2f3a7a"/><circle cx="330" cy="60" r="30" fill="#fdf0d2" opacity=".9"/>${flake(160,150,95,"#fff",7)}${flake(320,210,45,"#bfe3f5",4)}${flake(60,70,35,"#bfe3f5",3.5)}${flake(70,240,28,"#fff",3)}${[...Array(30)].map((_,i)=>`<circle cx="${(i*67)%400}" cy="${(i*41)%300}" r="${1.5+(i%3)}" fill="#fff" opacity=".7"/>`).join("")}</svg>`;
+    }
+    case "pointillisme": {
+      let s=""; const pal=["#e8553d","#f2b134","#e98aa6","#59a9d8","#1f8a8a"];
+      for(let i=0;i<520;i++){ const a=i*2.399, r=Math.sqrt(i)*5.6; const x=200+r*Math.cos(a), y=150+r*Math.sin(a)*.85; if(x<0||x>400||y<0||y>300)continue; const d=Math.hypot(x-200,y-150); const col=d<45?pal[1]:d<90?pal[(i%2)]:pal[3+(i%2)]; s+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(4.5-d/80).toFixed(1)}" fill="${col}"/>`; }
+      return wrap(s+`<rect x="186" y="150" width="28" height="80" rx="4" fill="#fffdf8" stroke="#2b2433" stroke-width="3"/><path d="M200 146 C188 128 196 112 200 100 C204 112 212 128 200 146Z" fill="#f2b134" stroke="#2b2433" stroke-width="3"/>`);
+    }
+    case "cercle": {
+      const cols=["#f2b134","#f59a2f","#f0762f","#e8553d","#d6427a","#9a4fa1","#6b5bb0","#3b6fc4","#2a9bc9","#1f8a8a","#5e9e4a","#a9c43a"];
+      let s=""; for(let i=0;i<12;i++){const a0=(i/12)*2*Math.PI-Math.PI/2-Math.PI/12, a1=a0+2*Math.PI/12; const R=125, r=55; const p=(a,R)=>`${200+R*Math.cos(a)},${150+R*Math.sin(a)}`; s+=`<path d="M${p(a0,r)} L${p(a0,R)} A${R},${R} 0 0 1 ${p(a1,R)} L${p(a1,r)} A${r},${r} 0 0 0 ${p(a0,r)}Z" fill="${cols[i]}" stroke="#2b2433" stroke-width="2.5"/>`;}
+      return wrap(`<circle cx="50" cy="260" r="60" fill="#fdf0d2"/>`+s+`<circle cx="200" cy="150" r="40" fill="#fffdf8" stroke="#2b2433" stroke-width="2.5"/><circle cx="188" cy="142" r="9" fill="#e8553d"/><circle cx="212" cy="142" r="9" fill="#3b6fc4"/><circle cx="200" cy="162" r="9" fill="#f2b134"/>`);
+    }
+    case "hiver": return wrap(`<rect width="400" height="300" fill="#dfeaf6"/><circle cx="310" cy="70" r="28" fill="#fff"/><path d="M0 170 L70 90 L130 150 L200 70 L280 160 L340 110 L400 160 L400 300 L0 300Z" fill="#9bb5de"/><path d="M0 200 Q100 170 200 195 T400 190 L400 300 L0 300Z" fill="#6f8fca"/><path d="M0 240 Q120 215 240 240 T400 235 L400 300 L0 300Z" fill="#fff"/>${[60,110,300,350].map((x,i)=>`<polygon points="${x},${150+i%2*20} ${x-24},${230+i%2*10} ${x+24},${230+i%2*10}" fill="#2f3a7a" stroke="#1c2350" stroke-width="2"/><rect x="${x-4}" y="${230+i%2*10}" width="8" height="14" fill="#1c2350"/>`).join("")}${[...Array(40)].map((_,i)=>`<circle cx="${(i*53)%400}" cy="${(i*29)%280}" r="2.2" fill="#fff"/>`).join("")}`);
+    case "masques": return wrap(`<circle cx="70" cy="70" r="80" fill="#efe6f7"/><circle cx="340" cy="250" r="70" fill="#fdf0d2"/><path d="M60 140 C60 90 130 80 200 110 C270 80 340 90 340 140 C340 200 280 230 240 200 C220 185 180 185 160 200 C120 230 60 200 60 140Z" fill="#7b5ea7" stroke="#2b2433" stroke-width="4"/><ellipse cx="140" cy="145" rx="30" ry="18" fill="#fffdf8" stroke="#2b2433" stroke-width="3"/><ellipse cx="260" cy="145" rx="30" ry="18" fill="#fffdf8" stroke="#2b2433" stroke-width="3"/><path d="M90 110 Q60 40 110 20 M120 100 Q120 30 160 15 M310 110 Q340 40 290 20 M280 100 Q280 30 240 15" stroke="#f2b134" stroke-width="8" fill="none" stroke-linecap="round"/>${[100,150,200,250,300].map(x=>`<circle cx="${x}" cy="${190-Math.abs(200-x)/6}" r="6" fill="#f2b134" stroke="#2b2433" stroke-width="2"/>`).join("")}<line x1="200" y1="80" x2="200" y2="230" stroke="#2b2433" stroke-dasharray="6 6" stroke-width="2"/>`);
+    case "arcimboldo": return wrap(`<rect width="400" height="300" fill="#f1f7ea"/><ellipse cx="200" cy="160" rx="105" ry="130" fill="#f2d7a6" stroke="#2b2433" stroke-width="3"/><circle cx="160" cy="130" r="20" fill="#c0392b" stroke="#2b2433" stroke-width="3"/><circle cx="240" cy="130" r="20" fill="#c0392b" stroke="#2b2433" stroke-width="3"/><path d="M160 112 q4-14 12-16 M240 112 q4-14 12-16" stroke="#5e9e4a" stroke-width="4" fill="none"/><path d="M200 140 C180 175 185 200 200 205 C215 200 220 175 200 140Z" fill="#c9b03a" stroke="#2b2433" stroke-width="3"/><path d="M150 230 Q200 270 250 230 Q200 250 150 230Z" fill="#f2b134" stroke="#2b2433" stroke-width="3"/>${[...Array(9)].map((_,i)=>`<ellipse cx="${110+i*22}" cy="${40+Math.abs(4-i)*8}" rx="22" ry="12" fill="${i%2?"#5e9e4a":"#8bbf5a"}" stroke="#2b2433" stroke-width="2.5" transform="rotate(${-40+i*10} ${110+i*22} ${40+Math.abs(4-i)*8})"/>`).join("")}`);
+    case "kandinsky": {
+      const sets=[["#f2b134","#e8553d","#3b3f8f","#5e9e4a"],["#e98aa6","#1f8a8a","#f2b134","#2b2433"],["#59a9d8","#f2b134","#e8553d","#7b5ea7"],["#5e9e4a","#e98aa6","#3b3f8f","#f2b134"],["#3b3f8f","#f2b134","#1f8a8a","#e8553d"],["#e8553d","#59a9d8","#f2b134","#5e9e4a"]];
+      let s=""; for(let i=0;i<6;i++){const x=(i%3)*133, y=Math.floor(i/3)*150; s+=`<rect x="${x}" y="${y}" width="134" height="150" fill="${sets[i][3]}"/>`; [62,44,28,14].forEach((r,k)=>s+=`<circle cx="${x+67}" cy="${y+75}" r="${r}" fill="${sets[i][k%3]}" stroke="#2b2433" stroke-width="1.5"/>`);}
+      return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${s}</svg>`;
+    }
+    case "goya": return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="gS" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#9a948f"/><stop offset="1" stop-color="#1d1a1f"/></radialGradient><linearGradient id="gB" x1="0" x2="1"><stop offset="0" stop-color="#f6efe2"/><stop offset="1" stop-color="#2b2433"/></linearGradient></defs><rect width="400" height="300" fill="#e9e1d1"/><circle cx="60" cy="50" r="26" fill="#f2b134" stroke="#2b2433" stroke-width="3"/>${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return `<line x1="${60+34*Math.cos(a)}" y1="${50+34*Math.sin(a)}" x2="${60+46*Math.cos(a)}" y2="${50+46*Math.sin(a)}" stroke="#2b2433" stroke-width="3" stroke-linecap="round"/>`}).join("")}<ellipse cx="250" cy="250" rx="95" ry="18" fill="#2b2433" opacity=".45"/><circle cx="210" cy="170" r="80" fill="url(#gS)" stroke="#2b2433" stroke-width="3"/>${[0,1,2,3,4,5].map(i=>`<rect x="${20+i*36}" y="262" width="34" height="26" fill="hsl(30,8%,${95-i*17}%)" stroke="#2b2433" stroke-width="2"/>`).join("")}</svg>`;
+    case "matisse": return wrap(`<rect width="400" height="300" fill="#1f8a8a"/><rect x="200" width="200" height="300" fill="#f2b134"/><path d="M90 250 C60 200 110 180 80 130 C60 95 100 60 110 40 C120 70 150 90 130 130 C115 165 150 190 120 250Z" fill="#fffdf8" stroke="#2b2433" stroke-width="3"/><path d="M280 260 C250 220 300 200 270 160 C250 120 300 110 290 70 C330 100 340 140 315 170 C300 190 340 220 310 260Z" fill="#e8553d" stroke="#2b2433" stroke-width="3"/><path d="M200 120 l12 28 30 2 -23 19 8 29 -27 -16 -27 16 8 -29 -23 -19 30 -2Z" fill="#3b3f8f" stroke="#2b2433" stroke-width="3"/><circle cx="350" cy="50" r="22" fill="#fffdf8" stroke="#2b2433" stroke-width="3"/><circle cx="40" cy="40" r="14" fill="#e98aa6" stroke="#2b2433" stroke-width="3"/>`);
+    case "mondrian": return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#fbf8f0"/><rect x="0" y="0" width="150" height="170" fill="#e1352a"/><rect x="290" y="210" width="110" height="90" fill="#2e4fa3"/><rect x="150" y="250" width="140" height="50" fill="#f4c430"/><rect x="330" y="0" width="70" height="80" fill="#f4c430"/><g fill="#1a1a1a"><rect x="150" y="0" width="10" height="300"/><rect x="0" y="170" width="290" height="10"/><rect x="280" y="80" width="10" height="220"/><rect x="290" y="200" width="110" height="10"/><rect x="320" y="0" width="10" height="210"/><rect x="160" y="80" width="240" height="10"/><rect x="160" y="240" width="120" height="10"/><rect x="0" y="80" width="150" height="8"/></g></svg>`;
+    case "azulejos": {
+      const tile=(x,y,rot)=>`<g transform="translate(${x+50} ${y+50}) rotate(${rot})"><rect x="-50" y="-50" width="100" height="100" fill="#f7f4ec" stroke="#2b2433" stroke-width="2"/><path d="M-50 -50 L0 -50 L-50 0Z" fill="#1f8a8a"/><path d="M0 -30 L30 0 L0 30 L-30 0Z" fill="#7b5ea7" stroke="#2b2433" stroke-width="2"/><circle cx="0" cy="0" r="8" fill="#f2b134" stroke="#2b2433" stroke-width="2"/><path d="M50 50 L20 50 L50 20Z" fill="#5e9e4a"/></g>`;
+      let s=""; for(let r=0;r<3;r++)for(let c=0;c<4;c++) s+=tile(c*100,r*100,((r+c)%4)*90); return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">${s}</svg>`;
+    }
+    case "miro": return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#f3ead6"/><g stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M40 220 L120 90 L210 160 L300 60 L360 200"/><path d="M120 90 L160 40 M210 160 L240 250"/></g><path d="M300 60 l8 -20 8 20 20 8 -20 8 -8 20 -8 -20 -20 -8Z" fill="#1a1a1a"/><circle cx="120" cy="90" r="16" fill="#e1352a" stroke="#1a1a1a" stroke-width="3"/><ellipse cx="210" cy="160" rx="26" ry="14" fill="#fff" stroke="#1a1a1a" stroke-width="3"/><circle cx="210" cy="160" r="7" fill="#1a1a1a"/><path d="M340 230 a22 22 0 1 1 0 -1Z" fill="#f4c430" stroke="#1a1a1a" stroke-width="3"/><path d="M60 230 q-16 -26 6 -40 q-6 22 18 30Z" fill="#2e4fa3" stroke="#1a1a1a" stroke-width="3"/><circle cx="240" cy="250" r="10" fill="#4f9a4a" stroke="#1a1a1a" stroke-width="3"/><path d="M160 40 l-6 -12 M160 40 l8 -10 M160 40 l12 2" stroke="#1a1a1a" stroke-width="3"/>${[[30,40],[80,150],[260,110],[370,120],[180,250],[330,30]].map(([x,y])=>`<path d="M${x-6} ${y} L${x+6} ${y} M${x} ${y-6} L${x} ${y+6}" stroke="#1a1a1a" stroke-width="2.5"/>`).join("")}</svg>`;
+    case "landart": {
+      let s=""; for(let i=0;i<70;i++){const a=i*.42, r=8+i*1.9; const x=200+r*Math.cos(a), y=150+r*Math.sin(a)*.8; const cols=["#c0392b","#e8553d","#f59a2f","#f2b134","#a9c43a","#5e9e4a"]; s+=`<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${(5+i*.08).toFixed(1)}" ry="${(3+i*.05).toFixed(1)}" fill="${cols[Math.floor(i/12)%6]}" stroke="#2b2433" stroke-width="1.2" transform="rotate(${(a*57).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`;}
+      return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#d9cfb4"/>${[...Array(25)].map((_,i)=>`<circle cx="${(i*79)%400}" cy="${(i*53)%300}" r="${3+i%4}" fill="#b6a98a"/>`).join("")}${s}</svg>`;
+    }
+  }
+  return wrap("");
+}
+
+/* =========================================================
+   Gabarits imprimables (zone de travail de la fiche élève)
+   ========================================================= */
+function gabarit(p){
+  const st=`stroke="#222" fill="none"`;
+  const W=600, H=430;
+  const svg = inner => `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" font-family="Nunito, sans-serif">${inner}</svg>`;
+  switch(p.gab){
+    case "sapin": {
+      let s=""; const rows=6, h=55, w=60, top=20;
+      for(let r=0;r<rows;r++) for(let i=0;i<=2*r;i++){ const y=top+r*h; const up=i%2===0; const cx=300-r*(w/2)+Math.floor(i/2)*w+(up?0:w/2);
+        const pts= up?`${cx},${y} ${cx-w/2},${y+h} ${cx+w/2},${y+h}`:`${cx-w/2},${y} ${cx+w/2},${y} ${cx},${y+h}`; s+=`<polygon points="${pts}" stroke="#222" stroke-width="2" fill="none" stroke-linejoin="round"/>`; }
+      s+=`<rect x="275" y="${top+rows*h}" width="50" height="60" ${st} stroke-width="2"/><polygon points="300,0 306,14 321,14 309,23 313,37 300,29 287,37 291,23 279,14 294,14" ${st} stroke-width="2"/>`;
+      s+=`<text x="20" y="410" font-size="14" fill="#555">Famille choisie : ☐ chaude   ☐ froide</text>`;
+      return svg(s);
+    }
+    case "flocon": {
+      let s=`<circle cx="190" cy="215" r="175" ${st} stroke-width="2.5" stroke-dasharray="10 6"/><text x="190" y="215" text-anchor="middle" font-size="16" fill="#999">✂ Découpe ce cercle</text>`;
+      const step=(x,y,n,txt,draw)=>`<g transform="translate(${x} ${y})"><circle cx="0" cy="0" r="22" fill="#222"/><text x="0" y="7" text-anchor="middle" font-size="20" fill="#fff" font-weight="800">${n}</text>${draw}<text x="40" y="70" font-size="13" fill="#222">${txt}</text></g>`;
+      s+=step(410,40,1,"Plie en deux",`<path d="M40 0 h70 a35 35 0 0 1 -70 0Z" stroke="#222" stroke-width="2" fill="none"/>`);
+      s+=step(410,150,2,"Plie en trois",`<path d="M75 0 L45 50 L105 50Z" stroke="#222" stroke-width="2" fill="none"/><path d="M45 50 a35 30 0 0 0 60 0" stroke="#222" stroke-width="2" fill="none"/>`);
+      s+=step(410,265,3,"Dessine et découpe",`<path d="M75 0 L45 55 L105 55Z" stroke="#222" stroke-width="2" fill="none"/><path d="M60 28 l8 6 -8 6 M90 28 l-8 6 8 6 M70 55 a5 5 0 0 1 10 0" stroke="#222" stroke-width="2" fill="none" stroke-dasharray="3 3"/>`);
+      return svg(s);
+    }
+    case "carte": {
+      let s=`<rect x="5" y="5" width="590" height="420" rx="10" ${st} stroke-width="2.5"/><line x1="300" y1="5" x2="300" y2="425" stroke="#222" stroke-width="1.5" stroke-dasharray="8 6"/><text x="300" y="20" text-anchor="middle" font-size="11" fill="#888">pli</text>`;
+      for(let i=0;i<14;i++) for(let j=0;j<10;j++) s+=`<circle cx="${25+i*20}" cy="${30+j*40}" r="1.3" fill="#ccc"/>`;
+      s+=`<text x="150" y="410" text-anchor="middle" font-size="13" fill="#666">RECTO · mon dessin en points</text>`;
+      s+=`<text x="450" y="60" text-anchor="middle" font-size="26" font-family="Caveat Brush, cursive" fill="#222">Joyeuses fêtes !</text>`;
+      s+=`<text x="330" y="105" font-size="14" fill="#444">Cher / Chère ......................................</text>`;
+      for(let k=0;k<7;k++) s+=`<line x1="330" y1="${145+k*36}" x2="570" y2="${145+k*36}" stroke="#bbb" stroke-width="1.3"/>`;
+      s+=`<text x="330" y="410" font-size="14" fill="#444">Signé : ..................................</text>`;
+      return svg(s);
+    }
+    case "cercle": {
+      let s=""; const cx=300, cy=215, R=195, r=80;
+      const lab=["P","T","S","T","P","T","S","T","P","T","S","T"];
+      for(let i=0;i<12;i++){const a0=(i/12)*2*Math.PI-Math.PI/2-Math.PI/12, a1=a0+Math.PI/6; const p=(a,RR)=>`${(cx+RR*Math.cos(a)).toFixed(1)},${(cy+RR*Math.sin(a)).toFixed(1)}`;
+        s+=`<path d="M${p(a0,r)} L${p(a0,R)} A${R},${R} 0 0 1 ${p(a1,R)} L${p(a1,r)} A${r},${r} 0 0 0 ${p(a0,r)}Z" stroke="#222" stroke-width="2" fill="none"/>`;
+        const am=a0+Math.PI/12; s+=`<text x="${(cx+(R-22)*Math.cos(am)).toFixed(1)}" y="${(cy+(R-22)*Math.sin(am)+6).toFixed(1)}" text-anchor="middle" font-size="${lab[i]==="T"?13:18}" font-weight="800" fill="#bbb">${lab[i]}</text>`;}
+      s+=`<text x="${cx}" y="${cy-20}" text-anchor="middle" font-size="13" fill="#666">Les primaires :</text>${[0,1,2].map(k=>`<line x1="${cx-55}" y1="${cy+8+k*24}" x2="${cx+55}" y2="${cy+8+k*24}" stroke="#bbb"/>`).join("")}`;
+      s+=`<text x="10" y="420" font-size="12" fill="#666">P = primaire · S = secondaire · T = tertiaire</text>`;
+      return svg(s);
+    }
+    case "hiver": {
+      return svg(`<rect x="5" y="5" width="590" height="420" rx="10" ${st} stroke-width="2.5"/><line x1="5" y1="220" x2="595" y2="220" stroke="#222" stroke-width="1.5" stroke-dasharray="10 8"/><text x="590" y="212" text-anchor="end" font-size="13" fill="#888">ligne d’horizon</text><text x="20" y="40" font-size="14" fill="#aaa">CIEL (bleu très clair)</text><text x="20" y="250" font-size="14" fill="#aaa">ARRIÈRE-PLAN (bleu moyen, petit)</text><text x="20" y="410" font-size="14" fill="#aaa">PREMIER PLAN (bleu foncé, grand)</text><g transform="translate(470 330)">${[0,1,2,3].map(i=>`<rect x="${i*28}" y="0" width="26" height="26" stroke="#222" fill="none" stroke-width="1.5"/>`).join("")}<text x="0" y="44" font-size="11" fill="#666">mon camaïeu : clair → foncé</text></g>`);
+    }
+    case "masque": {
+      return svg(`<line x1="300" y1="5" x2="300" y2="425" stroke="#999" stroke-width="1.5" stroke-dasharray="6 6"/><text x="306" y="20" font-size="11" fill="#999">axe de symétrie</text><path d="M60 200 C50 110 170 80 300 130 C430 80 550 110 540 200 C530 300 430 350 370 300 C340 275 260 275 230 300 C170 350 70 300 60 200Z" stroke="#222" stroke-width="3" fill="none"/><path d="M160 190 C170 160 240 160 250 195 C240 225 175 225 160 190Z" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/><path d="M350 195 C360 160 430 160 440 190 C425 225 360 225 350 195Z" stroke="#222" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/><circle cx="72" cy="200" r="7" stroke="#222" fill="none" stroke-width="2"/><circle cx="528" cy="200" r="7" stroke="#222" fill="none" stroke-width="2"/><text x="300" y="410" text-anchor="middle" font-size="13" fill="#666">✂ Découpe le contour et les yeux (pointillés) · ○ trous pour l’élastique</text>`);
+    }
+    case "visage": {
+      return svg(`<ellipse cx="300" cy="220" rx="170" ry="200" stroke="#222" stroke-width="3" fill="none"/><line x1="130" y1="200" x2="470" y2="200" stroke="#bbb" stroke-dasharray="6 6"/><line x1="300" y1="20" x2="300" y2="420" stroke="#bbb" stroke-dasharray="6 6"/><line x1="170" y1="290" x2="430" y2="290" stroke="#bbb" stroke-dasharray="6 6"/><line x1="200" y1="345" x2="400" y2="345" stroke="#bbb" stroke-dasharray="6 6"/><text x="480" y="204" font-size="13" fill="#999">les yeux</text><text x="440" y="294" font-size="13" fill="#999">le nez</text><text x="410" y="349" font-size="13" fill="#999">la bouche</text><text x="20" y="40" font-size="13" fill="#999">les cheveux ↓</text>`);
+    }
+    case "kandinsky": {
+      let s=""; const cw=190, ch=135; for(let r=0;r<3;r++)for(let c=0;c<3;c++){const x=10+c*(cw+5), y=10+r*(ch+5); s+=`<rect x="${x}" y="${y}" width="${cw}" height="${ch}" stroke="#222" stroke-width="2" fill="none"/><circle cx="${x+cw/2}" cy="${y+ch/2}" r="3" fill="#bbb"/><circle cx="${x+cw/2}" cy="${y+ch/2}" r="55" stroke="#ddd" stroke-dasharray="4 5" fill="none"/>`;} return svg(s);
+    }
+    case "goya": {
+      let s=`<text x="10" y="22" font-size="14" font-weight="800" fill="#222">Mon échelle de valeurs</text>`;
+      ["blanc","","","","","noir"].forEach((t,i)=>{s+=`<rect x="${10+i*97}" y="32" width="90" height="55" stroke="#222" stroke-width="2" fill="none"/><text x="${55+i*97}" y="104" text-anchor="middle" font-size="12" fill="#666">${i+1} ${t}</text>`;});
+      s+=`<rect x="10" y="118" width="580" height="305" rx="10" stroke="#222" stroke-width="2.5" fill="none"/><circle cx="55" cy="160" r="18" stroke="#222" fill="none" stroke-width="2"/>${[...Array(8)].map((_,i)=>{const a=i*Math.PI/4;return `<line x1="${55+24*Math.cos(a)}" y1="${160+24*Math.sin(a)}" x2="${55+33*Math.cos(a)}" y2="${160+33*Math.sin(a)}" stroke="#222" stroke-width="2"/>`}).join("")}<text x="95" y="166" font-size="12" fill="#666">source de lumière</text><circle cx="310" cy="270" r="95" stroke="#ccc" stroke-dasharray="5 6" fill="none"/><line x1="60" y1="380" x2="560" y2="380" stroke="#ccc" stroke-dasharray="5 6"/>`;
+      return svg(s);
+    }
+    case "matisse": return svg(`<rect x="5" y="5" width="590" height="420" rx="10" ${st} stroke-width="2.5"/><text x="300" y="215" text-anchor="middle" font-size="16" fill="#ccc">Colle ici tes formes organiques ✂</text><text x="20" y="410" font-size="13" fill="#888">Titre de mon œuvre : ...............................................................</text>`);
+    case "mondrian": {
+      let s=`<rect x="20" y="15" width="560" height="400" stroke="#222" stroke-width="2.5" fill="none"/>`;
+      for(let x=20;x<=580;x+=20) s+=`<line x1="${x}" y1="15" x2="${x}" y2="${x%100===0?25:21}" stroke="#222" stroke-width="1"/><line x1="${x}" y1="415" x2="${x}" y2="${x%100===0?405:409}" stroke="#222" stroke-width="1"/>`;
+      for(let y=15;y<=415;y+=20) s+=`<line x1="20" y1="${y}" x2="26" y2="${y}" stroke="#222"/><line x1="580" y1="${y}" x2="574" y2="${y}" stroke="#222"/>`;
+      return svg(s+`<text x="300" y="215" text-anchor="middle" font-size="14" fill="#ccc">Utilise les repères et ta règle 📏</text>`);
+    }
+    case "azulejo": {
+      let s=`<rect x="10" y="10" width="300" height="300" stroke="#222" stroke-width="3" fill="none"/><line x1="10" y1="10" x2="310" y2="310" stroke="#bbb" stroke-dasharray="6 6"/><line x1="310" y1="10" x2="10" y2="310" stroke="#bbb" stroke-dasharray="6 6"/><line x1="160" y1="10" x2="160" y2="310" stroke="#bbb" stroke-dasharray="6 6"/><line x1="10" y1="160" x2="310" y2="160" stroke="#bbb" stroke-dasharray="6 6"/><circle cx="160" cy="160" r="105" stroke="#ddd" stroke-dasharray="4 6" fill="none"/><text x="160" y="335" text-anchor="middle" font-size="13" fill="#666">1. Mon carreau-motif</text>`;
+      [[340,10,0],[470,10,90],[340,140,270],[470,140,180]].forEach(([x,y,r])=>{s+=`<rect x="${x}" y="${y}" width="125" height="125" stroke="#222" stroke-width="2" fill="none"/><g transform="translate(${x+62.5} ${y+62.5}) rotate(${r})"><path d="M-55 -55 l14 0 -14 14Z" fill="#222"/></g>`;});
+      s+=`<text x="465" y="290" text-anchor="middle" font-size="13" fill="#666">2. Je répète en tournant ↻</text><text x="465" y="308" text-anchor="middle" font-size="11" fill="#888">(le petit triangle noir indique le coin de départ)</text><text x="10" y="410" font-size="13" fill="#666">Couleurs du mudéjar : vert · blanc · violet foncé / brun · noir</text>`;
+      return svg(s);
+    }
+    case "miro": {
+      let s=`<text x="10" y="18" font-size="14" font-weight="800" fill="#222">Mon alphabet de symboles</text>`;
+      for(let i=0;i<6;i++) s+=`<rect x="${10+i*98}" y="26" width="90" height="70" rx="8" stroke="#222" stroke-width="2" fill="none"/>`;
+      s+=`<rect x="10" y="110" width="580" height="315" rx="10" stroke="#222" stroke-width="2.5" fill="none"/>`;
+      return svg(s);
+    }
+    case "landart": {
+      let s=`<rect x="10" y="10" width="370" height="410" rx="10" stroke="#222" stroke-width="2.5" fill="none"/><text x="20" y="34" font-size="14" font-weight="800" fill="#222">Le plan de notre œuvre</text>`;
+      const mats=["feuilles","pierres","branches","fleurs tombées","pommes de pin","écorces","herbe","sable / terre"];
+      s+=`<text x="400" y="34" font-size="14" font-weight="800" fill="#222">Nos matériaux</text>`;
+      mats.forEach((m,i)=>s+=`<rect x="400" y="${50+i*30}" width="16" height="16" stroke="#222" fill="none" stroke-width="2"/><text x="424" y="${63+i*30}" font-size="13" fill="#222">${m}</text>`);
+      s+=`<text x="400" y="315" font-size="14" font-weight="800" fill="#222">Mon rôle</text>`;
+      ["récolteur·se","constructeur·rice","photographe","chef·fe de projet"].forEach((m,i)=>s+=`<rect x="400" y="${328+i*24}" width="14" height="14" stroke="#222" fill="none" stroke-width="2"/><text x="420" y="${340+i*24}" font-size="12" fill="#222">${m}</text>`);
+      return svg(s);
+    }
+  }
+  return svg(`<rect x="5" y="5" width="590" height="420" rx="10" ${st} stroke-width="2.5"/>`);
+}
+
+/* =========================================================
+   Vues publiques
+   ========================================================= */
+function currentPlancheIds(){ // planches du mois en cours (année scolaire)
+  const m=new Date().getMonth()+1; return PLANCHES.filter(p=>p.moisN===m).map(p=>p.id);
+}
+function pcard(p){
+  const now=currentPlancheIds().includes(p.id);
+  return `<a class="card pcard" href="#/planche/${p.id}" style="--pc:${p.col}">
+    <div class="art" style="background:${p.col}22">${illus(p)}<span class="num">${p.n}</span><span class="mois">${p.mois}</span>${now?'<span class="now">★ EN CE MOMENT</span>':""}</div>
+    <div class="body"><h3>${p.titre}${es(p.es.t,"lg")}</h3><p>${p.sous}${es(p.es.s)}</p>
+      <div class="meta"><span class="chip c${p.tri}">${p.tri}${p.tri===1?"er":"e"} trimestre</span><span class="chip">${p.seances} séance${p.seances>1?"s":""}<span class="es">${p.seances} sesión${p.seances>1?"es":""}</span></span><span class="chip">🎨 ${esc(p.artiste.nom)}</span></div>
+    </div></a>`;
+}
+function vAccueil(){
+  const now=currentPlancheIds().map(getP);
+  return `<div class="view">
+  <section class="hero"><div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Bonjour les artistes ! ✿</span>${es("¡Hola, artistas!")}
+      <h1 class="big">Mathilde <em>Arts</em><br>Atelier de plastique</h1>
+      <p class="es" style="font-size:18px;margin:-6px 0 12px">Taller de plástica</p>
+      <p class="lead">Quatorze planches pour créer, observer et s’amuser en français tout au long de l’année de 3º : des formes, des couleurs, de grands artistes… et des trésors d’Aragon.${es("Catorce láminas para crear, observar y divertirse en francés durante todo el curso de 3º: formas, colores, grandes artistas… y tesoros de Aragón.")}</p>
+      <div class="cta"><a class="btn primary" href="#/planches">Voir les planches →</a><a class="btn" href="#/calendrier">📅 Le calendrier</a><a class="btn ochre" href="#/prof">🔒 Espace Mathilde</a></div>
+      <div class="chips" style="margin-top:22px"><span class="chip c1">3º Primaria</span><span class="chip c2">Section française</span><span class="chip c3">Currículo de Aragón</span><span class="chip c4">3º A · 3º B · 3º C</span></div>
+    </div>
+    <div class="palette-art">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <g class="blob"><path d="M205 30C110 30 35 100 35 195c0 92 68 175 160 175 38 0 52-20 45-46-6-22 4-40 30-40h45c58 0 85-38 85-90C400 110 320 30 205 30z" fill="#f4e3c8" stroke="#2b2433" stroke-width="6"/>
+        <circle cx="120" cy="150" r="34" fill="#e8553d" stroke="#2b2433" stroke-width="5"/><circle cx="200" cy="100" r="30" fill="#f2b134" stroke="#2b2433" stroke-width="5"/><circle cx="285" cy="135" r="30" fill="#1f8a8a" stroke="#2b2433" stroke-width="5"/><circle cx="110" cy="245" r="30" fill="#3b3f8f" stroke="#2b2433" stroke-width="5"/><circle cx="320" cy="215" r="24" fill="#e98aa6" stroke="#2b2433" stroke-width="5"/><circle cx="190" cy="285" r="26" fill="#fbf6ee" stroke="#2b2433" stroke-width="5"/></g>
+        <g transform="rotate(35 300 300)"><rect x="285" y="170" width="26" height="190" rx="10" fill="#a0673b" stroke="#2b2433" stroke-width="5"/><rect x="283" y="150" width="30" height="34" fill="#c9c3b9" stroke="#2b2433" stroke-width="5"/><path d="M283 150 C283 110 298 90 298 70 C298 90 313 110 313 150Z" fill="#e8553d" stroke="#2b2433" stroke-width="5"/></g>
+      </svg>
+    </div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <div class="banner"><div class="em">👋</div><div><b>Reprise en décembre :</b> on démarre avec 3 planches courtes et festives (sapin, flocons, carte de vœux) pour terminer le 1er trimestre en douceur, puis on suit le calendrier jusqu’à l’exposition de juin. <a href="#/calendrier">Voir le calendrier →</a>${es("<b>Vuelta en diciembre:</b> empezamos con 3 láminas cortas y festivas (abeto, copos y felicitación) para acabar el 1.er trimestre con calma, y después seguimos el calendario hasta la exposición de junio.")}</div></div>
+  </div></section>
+
+  ${now.length?`<section class="block"><div class="wrap"><h2 class="sec">Ce mois-ci <span class="hand">en ce moment ✦</span>${es("Este mes","lg")}</h2><p class="sub">Les planches prévues pour ce mois.${es("Las láminas previstas para este mes.")}</p><div class="grid g3">${now.map(pcard).join("")}</div></div></section>`:""}
+
+  <section class="block"><div class="wrap">
+    <h2 class="sec">Comment ça marche ? <span class="hand">mode d’emploi</span>${es("¿Cómo funciona?","lg")}</h2>
+    <div class="grid g4" style="margin-top:18px">
+      ${[["🖼️","Je découvre","Chaque planche présente un artiste, une explication simple et le vocabulaire en français.","#e8553d","Descubro","Cada lámina presenta un artista, una explicación sencilla y el vocabulario en francés."],["✂️","Je crée","Les étapes, le matériel, les idées et les astuces pour réussir sa création.","#f2b134","Creo","Los pasos, el material, las ideas y los trucos para que la creación salga bien."],["🖨️","J’imprime","Avec le mot de passe, Mathilde imprime la fiche élève et la rubrique.","#1f8a8a","Imprimo","Con la contraseña, Mathilde imprime la ficha del alumno y la rúbrica."],["📊","J’évalue","Dans l’espace privé : élèves, rubriques, notes et résumé par classe.","#3b3f8f","Evalúo","En el área privada: alumnado, rúbricas, notas y resumen por clase."]].map(([e,t,d,c,te,de],i)=>`<div class="card" style="transform:rotate(${[-1,1,-.5,.8][i]}deg)"><div class="tape" style="background:${c}88"></div><div style="font-size:38px">${e}</div><h3 style="font-family:var(--f-title);margin:6px 0 4px">${t}${es(te,"lg")}</h3><p class="small" style="margin:0;font-size:14.5px">${d}${es(de)}</p></div>`).join("")}
+    </div>
+  </div></section>
+  </div>`;
+}
+let filtreTri="all";
+function vPlanches(){
+  const list=PLANCHES.filter(p=>filtreTri==="all"||p.tri==filtreTri);
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Les planches <span class="hand">14 aventures</span>${es("Las láminas · 14 aventuras","lg")}</h2>
+    <p class="sub">Clique sur une planche pour découvrir l’artiste, l’explication, les étapes, le vocabulaire, les idées et la rubrique d’évaluation.${es("Pulsa en una lámina para descubrir el artista, la explicación, los pasos, el vocabulario, las ideas y la rúbrica de evaluación.")}</p>
+    <div class="filters">${[["all","Toutes","Todas"],["1","1er trimestre · Décembre","1.er trimestre"],["2","2e trimestre","2.º trimestre"],["3","3e trimestre","3.er trimestre"]].map(([k,l,e])=>`<button data-f="${k}" class="${filtreTri==k?"on":""}">${l} <small style="opacity:.6;font-style:italic">/ ${e}</small></button>`).join("")}</div>
+    <div class="grid g3">${list.map(pcard).join("")}</div>
+  </div></section></div>`;
+}
+function rubTable(p){
+  return `<div class="tbl-scroll"><table class="rub"><thead><tr><th>Critère<span class="es nob">Criterio</span></th>${LEVELS.map(l=>`<th class="lv${l.n}">${l.n} · ${l.nom}<span class="es nob">${l.es}</span></th>`).join("")}</tr></thead><tbody>${p.rub.map((r,ri)=>`<tr><td>${esc(r.c)}${es(p.es.r[ri])}</td>${r.d.map((d,i)=>`<td>${esc(d)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+  <p class="small" style="margin-top:10px">Note sur 10 = moyenne des niveaux × 2,5 (1 → 2,5 · 2 → 5 · 3 → 7,5 · 4 → 10).${es("Nota sobre 10 = media de los niveles × 2,5. Calificación: IN &lt;5 · SU 5 · BI 6 · NT 7-8 · SB 9-10.")}</p>`;
+}
+function vPlanche(id){
+  const p=getP(id); if(!p) return vPlanches();
+  const i=PLANCHES.indexOf(p), prev=PLANCHES[i-1], next=PLANCHES[i+1];
+  return `<div class="view" style="--pc:${p.col}">
+  <div class="wrap">
+    <a class="back" href="#/planches">← Toutes les planches <small style="font-style:italic;opacity:.7">/ Todas las láminas</small></a>
+    <div class="detail-hero">
+      <div>
+        <div class="chips"><span class="chip c${p.tri}">Planche ${p.n} · ${p.tri}${p.tri===1?"er":"e"} trimestre<span class="es">Lámina ${p.n}</span></span><span class="chip">📅 ${p.mois}<span class="es">${MOIS_ES[p.mois]}</span></span><span class="chip">⏱️ ${p.seances} séance${p.seances>1?"s":""}<span class="es">${p.seances} sesión${p.seances>1?"es":""}</span></span></div>
+        <h1 class="ptitle">${p.titre}${es(p.es.t,"lg")}</h1>
+        <p class="lead" style="margin:0">${p.sous}${es(p.es.s)}</p>
+        <div class="palette-dots" style="margin-top:16px"><i style="background:${p.col}"></i><i style="background:${p.col2}"></i><i style="background:var(--paper2)"></i></div>
+      </div>
+      <div class="artbox">${illus(p)}</div>
+    </div>
+
+    <div class="print-bar">
+      <span class="t">🖨️ <span>Imprimer pour la classe <span class="es" style="color:#cfc6d8">Imprimir para la clase ${isUnlocked()?"":"· con contraseña"}</span></span> ${isUnlocked()?'<span class="unlock-badge">✓ déverrouillé</span>':''}</span>
+      <button class="btn sm ochre" data-print="fiche" data-id="${p.id}">Fiche élève <small style="opacity:.7">/ ficha</small></button>
+      <button class="btn sm teal" data-print="rubrique" data-id="${p.id}">Rubrique <small style="opacity:.8">/ rúbrica</small></button>
+      <button class="btn sm primary" data-print="tout" data-id="${p.id}">Fiche + rubrique <small style="opacity:.8">/ todo</small></button>
+    </div>
+
+    <div class="dgrid">
+      <div class="card full"><h4><span class="ic" style="background:${p.col}33">💡</span><span class="hb">L’explication${es("La explicación")}</span></h4><p style="font-size:18px;margin:0">${p.explication}</p>${es(p.es.x,"blk")}</div>
+      <div class="card"><h4><span class="ic" style="background:#fdf0d2">🎨</span><span class="hb">L’artiste${es("El artista")}</span></h4>
+        <div class="artist"><div class="ava" style="background:${p.col}">${p.artiste.ini}</div><div><b style="font-size:19px;font-family:var(--f-title)">${p.artiste.nom}</b><p style="margin:4px 0 0">${p.artiste.info}</p>${es(p.es.a)}</div></div>
+        <p class="quote">« ${p.artiste.q} »${es("«"+p.es.q+"»")}</p></div>
+      <div class="card"><h4><span class="ic" style="background:#dcefee">🎯</span><span class="hb">J’apprends à…${es("Aprendo a…")}</span></h4><ul class="dots">${li2(p.objectifs,p.es.o)}</ul>
+        <h4 style="margin-top:16px"><span class="ic" style="background:#e3e4f4">🧺</span><span class="hb">Le matériel${es("El material")}</span></h4><ul class="dots">${li2(p.materiel,p.es.m)}</ul></div>
+      <div class="card full"><h4><span class="ic" style="background:#fde4df">✂️</span><span class="hb">Les étapes${es("Los pasos")}</span></h4><ol class="steps">${li2(p.etapes,p.es.e)}</ol></div>
+      <div class="card full"><h4><span class="ic" style="background:#fdf0d2">🗣️</span><span class="hb">Le vocabulaire${es("El vocabulario · francés → español")}</span></h4><div class="vocab">${p.vocab.map(([f,e])=>`<div><b>${f}</b><span>${e}</span></div>`).join("")}</div></div>
+      <div class="card"><h4><span class="ic" style="background:#e6f2d9">🌟</span><span class="hb">Idées${es("Ideas")}</span></h4><ul class="dots">${li2(p.idees,p.es.i)}</ul></div>
+      <div class="card"><h4><span class="ic" style="background:#efe6f7">🪄</span><span class="hb">Astuces de Mathilde${es("Trucos de Mathilde")}</span></h4><ul class="dots">${li2(p.astuces,p.es.k)}</ul></div>
+      <div class="card full"><h4><span class="ic" style="background:#e3e4f4">📋</span><span class="hb">Rubrique d’évaluation${es("Rúbrica de evaluación")}</span></h4>${rubTable(p)}</div>
+      <div class="card full" style="background:var(--paper2)"><h4><span class="ic" style="background:#fff">📘</span><span class="hb">Référence curriculaire (Aragon)${es("Referencia curricular (Aragón)")}</span></h4>
+        <div class="chips" style="margin-bottom:10px">${p.ce.map(c=>`<span class="chip" style="background:${CE[c].c}22;border-color:${CE[c].c}">${c} · ${CE[c].t}</span>`).join("")}</div>
+        <p class="small" style="margin:0"><b>Saberes:</b> ${p.saberes} · <b>Área:</b> Educación Plástica y Visual, 2.º ciclo (3.º).</p></div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;margin-top:28px;gap:10px;flex-wrap:wrap">
+      ${prev?`<a class="btn" href="#/planche/${prev.id}">← ${prev.n}. ${prev.titre}</a>`:"<span></span>"}
+      ${next?`<a class="btn primary" href="#/planche/${next.id}">${next.n}. ${next.titre} →</a>`:""}
+    </div>
+  </div></div>`;
+}
+function vCalendrier(){
+  const months=[
+    {m:"Décembre 2026",me:"Diciembre 2026",n:12,c:"#e8553d",note:"Reprise ! Fin du 1er trimestre avant les vacances de Noël : 3 planches courtes et festives. La carte de vœux part dans les familles avant les vacances.",ne:"¡Vuelta! Final del 1.er trimestre antes de las vacaciones de Navidad: 3 láminas cortas y festivas. La felicitación llega a las familias antes de vacaciones."},
+    {m:"Janvier 2027",me:"Enero 2027",n:1,c:"#f2b134",note:"Retour des vacances : bases de la couleur. Le cercle chromatique sert pour toute l’année.",ne:"Vuelta de vacaciones: bases del color. El círculo cromático sirve para todo el curso."},
+    {m:"Février 2027",me:"Febrero 2027",n:2,c:"#7b5ea7",note:"Carnaval ! Les masques peuvent défiler à la fête de l’école.",ne:"¡Carnaval! Las máscaras pueden desfilar en la fiesta del cole."},
+    {m:"Mars 2027",me:"Marzo 2027",n:3,c:"#1f8a8a",note:"Fresque collective Kandinsky + découverte de Goya, peintre aragonais. Fin du 2e trimestre.",ne:"Mural colectivo de Kandinsky y descubrimiento de Goya, pintor aragonés. Final del 2.º trimestre."},
+    {m:"Avril 2027",me:"Abril 2027",n:4,c:"#3b3f8f",note:"3e trimestre : formes organiques (Matisse) et lignes droites (Mondrian).",ne:"3.er trimestre: formas orgánicas (Matisse) y líneas rectas (Mondrian)."},
+    {m:"Mai 2027",me:"Mayo 2027",n:5,c:"#5e9e4a",note:"Patrimoine aragonais (mudéjar de Teruel) et imagination (Miró).",ne:"Patrimonio aragonés (mudéjar de Teruel) e imaginación (Miró)."},
+    {m:"Juin 2027",me:"Junio 2027",n:6,c:"#e98aa6",note:"Land art dehors et grande exposition de fin d’année pour les familles.",ne:"Land art al aire libre y gran exposición de fin de curso para las familias."}
+  ];
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Le calendrier <span class="hand">décembre → juin</span>${es("El calendario · de diciembre a junio","lg")}</h2>
+    <p class="sub">Programmation à partir de la reprise en décembre, sur une base d’<b>1 séance hebdomadaire d’environ 45-60 min</b> (à adapter à l’horaire de chaque groupe de 3º). Les planches de 2 séances peuvent s’étaler sur deux semaines.${es("Programación desde la vuelta en diciembre, con <b>1 sesión semanal de unos 45-60 min</b> (adaptable al horario de cada grupo de 3º). Las láminas de 2 sesiones pueden repartirse en dos semanas.")}</p>
+    <div class="timeline">${months.map(mo=>`<div class="tl-month" style="--mc:${mo.c}"><h3>${mo.m}${es(mo.me,"lg")}</h3><p class="note">${mo.note}${es(mo.ne)}</p><div class="tl-items">${PLANCHES.filter(p=>p.moisN===mo.n).map(p=>`<a href="#/planche/${p.id}"><i style="background:${p.col}">${p.n}</i><span>${p.titre} <span class="small">· ${p.seances}s</span><span class="es nob" style="font-size:12px">${p.es.t}</span></span></a>`).join("")}</div></div>`).join("")}</div>
+    <div class="card" style="margin-top:10px"><h4><span class="ic" style="background:#fdf0d2">🧮</span><span class="hb">Récapitulatif${es("Resumen")}</span></h4>
+      <div class="tbl-scroll"><table class="map"><thead><tr><th>Trimestre<span class="es nob">Trimestre</span></th><th>Planches<span class="es nob">Láminas</span></th><th>Séances<span class="es nob">Sesiones</span></th><th>Évaluation<span class="es nob">Evaluación</span></th></tr></thead><tbody>
+      ${[1,2,3].map(t=>{const ps=PLANCHES.filter(p=>p.tri===t);return `<tr><td><b>${t}${t===1?"er":"e"} trimestre</b>${t===1?" (reprise)":""}</td><td>${ps.map(p=>p.n).join(", ")}</td><td>${ps.reduce((a,p)=>a+p.seances,0)}</td><td>Moyenne des planches du trimestre${es("Media de las láminas del trimestre")}</td></tr>`}).join("")}
+      </tbody></table></div></div>
+  </div></section></div>`;
+}
+function vAtelier(){
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Idées &amp; astuces <span class="hand">pour un atelier qui roule</span>${es("Ideas y trucos para un taller que funcione","lg")}</h2>
+    <p class="sub">Petits secrets d’organisation pour que la plastique en français soit un moment joyeux, calme et propre.${es("Pequeños secretos de organización para que la plástica en francés sea un momento alegre, tranquilo y limpio.")}</p>
+    <div class="tipsgrid">${TIPS.map((t,i)=>`<div class="tip" style="--rot:${[-1,.8,-.4,1,-.8,.5,-.6,.9,-.3][i]}deg"><div class="e">${t.e}</div><b>${t.t}${es(t.te,"lg")}</b><p>${t.p}${es(t.pe)}</p></div>`).join("")}</div>
+    <div class="hr-wave"></div>
+    <h2 class="sec" style="font-size:32px">Phrases utiles en classe${es("Frases útiles en clase","lg")}</h2>
+    <div class="vocab" style="margin-top:14px">${[["Prenez vos pinceaux.","Coged los pinceles."],["On range !","¡Recogemos!"],["Rince ton pinceau.","Aclara tu pincel."],["Pas trop d’eau !","¡No demasiada agua!"],["Qu’est-ce que tu ressens ?","¿Qué sientes?"],["Bravo, c’est magnifique !","¡Bravo, es precioso!"],["Lève la main.","Levanta la mano."],["Écris ton prénom.","Escribe tu nombre."],["On montre son travail.","Enseñamos el trabajo."],["J’ai fini, maîtresse !","¡He terminado, profe!"]].map(([f,e])=>`<div><b>${f}</b><span>${e}</span></div>`).join("")}</div>
+  </div></section></div>`;
+}
+function vCurriculum(){
+  return `<div class="view"><section class="block"><div class="wrap">
+    <h2 class="sec">Le curriculum d’Aragon <span class="hand">BOA</span>${es("Currículo de Aragón","lg")}</h2>
+    <p class="sub">Cadre réglementaire de la programmation de plastique en 3º de Primaria (deuxième cycle) en Aragon.${es("Marco normativo de la programación de Plástica en 3.º de Educación Primaria (segundo ciclo) en la Comunidad Autónoma de Aragón. Los textos legales se mantienen en español.")}</p>
+    <div class="grid g3" style="margin-bottom:24px">
+      <div class="card"><h4><span class="ic" style="background:#fde4df">⚖️</span><span class="hb">Réglementation${es("Normativa")}</span></h4><ul class="dots" style="font-size:15px">
+        <li>LOMLOE (LO 3/2020) y Real Decreto 157/2022, enseñanzas mínimas de Primaria.</li>
+        <li><b>Orden ECD/1112/2022, de 18 de julio</b> (BOA), currículo y evaluación de Educación Primaria en Aragón.</li>
+        <li>Modificada por la <b>Orden ECD/866/2024, de 25 de julio</b>.</li></ul></div>
+      <div class="card"><h4><span class="ic" style="background:#dcefee">🧩</span><span class="hb">Domaine${es("Área")}</span></h4><p style="margin:0;font-size:15px">En Aragón, la Educación Artística se concreta en el área de <b>Educación Plástica y Visual</b>, con competencias específicas propias (CE.EPV) y criterios de evaluación por ciclo. 3º pertenece al <b>segundo ciclo</b>.</p></div>
+      <div class="card"><h4><span class="ic" style="background:#fdf0d2">🇫🇷</span><span class="hb">Approche${es("Enfoque")}</span></h4><p style="margin:0;font-size:15px">Impartida en francés (modelo bilingüe), con apoyo visual, vocabulario bilingüe en cada lámina, situaciones de aprendizaje, DUA y evaluación formativa con rúbricas.</p></div>
+    </div>
+    <h3 style="font-family:var(--f-title);font-size:26px;margin:10px 0 12px">Compétences spécifiques${es("Competencias específicas","lg")}</h3>
+    <div class="ce-grid">${Object.entries(CE).map(([k,v])=>`<div class="ce" style="--cc:${v.c}"><div class="code" style="color:${v.c}">${k}</div><b style="font-family:var(--f-title);font-size:18px">${v.t}</b><p class="small" style="font-size:14px;margin:6px 0 0">${v.d}</p></div>`).join("")}</div>
+    <p class="small" style="margin-top:10px">Redacción sintetizada a partir del Anexo de la Orden ECD/1112/2022. Para documentos oficiales, copiar literalmente los criterios de evaluación del 2º ciclo del Anexo publicado en el BOA.</p>
+    <h3 style="font-family:var(--f-title);font-size:26px;margin:26px 0 12px">Planches et compétences${es("Relación láminas – competencias","lg")}</h3>
+    <div class="tbl-scroll"><table class="map"><thead><tr><th>Planche<span class="es nob">Lámina</span></th><th>Trim.</th>${Object.keys(CE).map(k=>`<th>${k}</th>`).join("")}<th>Saberes</th></tr></thead><tbody>
+      ${PLANCHES.map(p=>`<tr><td><a href="#/planche/${p.id}"><b>${p.n}. ${p.titre}</b></a>${es(p.es.t,"nob")}</td><td>${p.tri}º</td>${Object.keys(CE).map(k=>`<td>${p.ce.includes(k)?'<span class="tick" style="background:'+CE[k].c+'"></span>':""}</td>`).join("")}<td style="text-align:left;font-size:13px">${p.saberes}</td></tr>`).join("")}
+    </tbody></table></div>
+    <div class="grid g3" style="margin-top:24px">
+      <div class="card"><h4><span class="ic" style="background:#e3e4f4">📊</span><span class="hb">Évaluation${es("Evaluación")}</span></h4><p style="margin:0;font-size:15px">Continua, formativa e integradora. Cada lámina tiene una rúbrica de 4 criterios × 4 niveles. Resultados: Insuficiente (IN), Suficiente (SU), Bien (BI), Notable (NT), Sobresaliente (SB).</p></div>
+      <div class="card"><h4><span class="ic" style="background:#e6f2d9">♿</span><span class="hb">CUA (DUA)${es("Diseño Universal para el Aprendizaje")}</span></h4><p style="margin:0;font-size:15px">Plantillas impresas, apoyos visuales, materiales alternativos, tiempos flexibles y producción individual o cooperativa en cada lámina.</p></div>
+      <div class="card"><h4><span class="ic" style="background:#fde4df">🏛️</span><span class="hb">Patrimoine aragonais${es("Patrimonio aragonés")}</span></h4><p style="margin:0;font-size:15px">Goya (Fuendetodos), el mudéjar de Teruel y las tradiciones de carnaval conectan el área con la identidad cultural de Aragón.</p></div>
+    </div>
+  </div></section></div>`;
+}
+
+/* =========================================================
+   Impression
+   ========================================================= */
+const faces=`<div class="sh-faces">${[["#5e9e4a","M-9 5 Q0 13 9 5","J’ai réussi"],["#f2b134","M-9 8 L9 8","Presque"],["#e8553d","M-9 10 Q0 2 9 10","Difficile"]].map(([c,m,t])=>`<div><svg width="40" height="40" viewBox="-20 -20 40 40"><circle r="17" fill="none" stroke="#222" stroke-width="2.5"/><circle cx="-6" cy="-4" r="2.3" fill="#222"/><circle cx="6" cy="-4" r="2.3" fill="#222"/><path d="${m}" stroke="#222" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><br>${t}</div>`).join("")}</div>`;
+function sheetHead(p,label){
+  return `<div class="sh-head"><div class="lg">Mathilde <span>Arts</span> <small style="font-family:var(--f-body);font-size:9pt;color:#666">· ${label}</small></div><div class="nb">${p.n}</div></div>`;
+}
+function ficheHTML(p){
+  return `<div class="sheet">
+    ${sheetHead(p,"Plastique 3º")}
+    <div class="sh-id"><div>Prénom et nom <i style="font-weight:400;color:#777">/ nombre</i> :</div><div>Classe <i style="font-weight:400;color:#777">/ clase</i> : 3º ___</div><div>Date <i style="font-weight:400;color:#777">/ fecha</i> :</div></div>
+    <h1 class="sh-title">${p.titre} <span style="font-size:11pt;font-weight:600;font-style:italic;color:#777">/ ${p.es.t}</span></h1><p class="sh-sub">${p.sous} — avec ${p.artiste.nom}</p>
+    <div class="sh-cols">
+      <div class="sh-box"><h5>✂ Les étapes <small style="font-family:var(--f-body);font-size:8pt;color:#777;font-style:italic">/ los pasos</small></h5><ol>${p.etapes.map((e,i)=>`<li>${e}<span class="sh-es">${p.es.e[i]}</span></li>`).join("")}</ol></div>
+      <div class="sh-box"><h5>🎨 L’artiste <small style="font-family:var(--f-body);font-size:8pt;color:#777;font-style:italic">/ el artista</small></h5><div>${p.artiste.info}</div><h5 style="margin-top:4px">🗣 Les mots <small style="font-family:var(--f-body);font-size:8pt;color:#777;font-style:italic">/ las palabras</small></h5><div class="sh-vocab">${p.vocab.slice(0,6).map(([f,e])=>`<span><b>${f}</b> <i style="color:#777">${e}</i></span>`).join(" · ")}</div></div>
+    </div>
+    <div class="sh-frame">${gabarit(p)}</div>
+    <div class="sh-auto"><div><b style="font-family:var(--f-hand);font-size:14pt;font-weight:400">Mon autoévaluation</b> <i style="font-size:8pt;color:#777">/ autoevaluación</i><br>${faces}</div><div class="sh-lines"><div>J’ai aimé <i style="color:#777;font-size:8pt">/ me ha gustado</i> :</div><div>C’était difficile <i style="color:#777;font-size:8pt">/ me ha costado</i> :</div></div></div>
+  </div>`;
+}
+function rubriqueHTML(p, eleve){
+  return `<div class="sheet">
+    ${sheetHead(p,"Rubrique d’évaluation")}
+    <div class="sh-id"><div>Élève : ${eleve?esc(eleve):""}</div><div>Classe : 3º ___</div><div>Date :</div></div>
+    <h1 class="sh-title" style="font-size:20pt">${p.n}. ${p.titre}</h1><p class="sh-sub">${p.ce.join(" · ")} — Educación Plástica y Visual · Orden ECD/1112/2022 (Aragón)</p>
+    <table class="prub"><thead><tr><th>Critère<br><small>Criterio</small></th>${LEVELS.map(l=>`<th>${l.n} · ${l.nom}<br><small>${l.es}</small></th>`).join("")}<th>Niv.</th></tr></thead>
+    <tbody>${p.rub.map((r,ri)=>`<tr><td class="cr">${r.c}<span class="sh-es">${p.es.r[ri]}</span></td>${r.d.map(d=>`<td>☐ ${d}</td>`).join("")}<td class="sc"></td></tr>`).join("")}</tbody></table>
+    <p style="font-size:9pt;color:#444;margin:6px 0">Note /10 = moyenne des niveaux × 2,5 · IN &lt;5 · SU 5-5,9 · BI 6-6,9 · NT 7-8,9 · SB 9-10</p>
+    <div class="prub-foot"><div><b>Note finale</b> <i style="font-size:8pt;color:#777">/ nota final</i><b> :</b> ______ / 10 &nbsp;&nbsp; <b>Calif.:</b> ______</div><div><b>Observations de Mathilde</b> <i style="font-size:8pt;color:#777">/ observaciones</i><b> :</b></div></div>
+  </div>`;
+}
+function doPrint(html){
+  const pa=$("#print-area"); pa.innerHTML=html;
+  setTimeout(()=>{window.print()},150);
+}
+window.addEventListener("afterprint",()=>{$("#print-area").innerHTML=""});
+function printPlanche(id,what){
+  const p=getP(id);
+  requireUnlock(()=>{
+    let h="";
+    if(what==="fiche"||what==="tout") h+=ficheHTML(p);
+    if(what==="rubrique"||what==="tout") h+=rubriqueHTML(p);
+    doPrint(h);
+    if(location.hash.startsWith("#/planche/")) render();
+  },"Mot de passe pour imprimer la fiche.");
+}
+
+/* =========================================================
+   Espace Mathilde (privé)
+   ========================================================= */
+const DB_KEY="mathildeArts_v1";
+let db=load(DB_KEY,null);
+if(!db||!db.eleves){ db={eleves:{"3A":[],"3B":[],"3C":[]}, notes:{}, ver:1}; }
+const save=()=>{ if(!store(DB_KEY,db)) toast("⚠️ Impossible d’enregistrer (stockage du navigateur indisponible)"); };
+const uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-4);
+let ui={tab:"eleves", cls:"3A", pl:PLANCHES[0].id, sumCls:"all", sumTri:"all"};
+ui=Object.assign(ui, load("mathildeArts_ui",{}));
+const saveUi=()=>store("mathildeArts_ui",ui);
+
+function gradeOf(sid,pid){
+  const e=db.notes[sid]?.[pid]; if(!e||!e.l) return null;
+  const vals=e.l.filter(x=>x>0); if(vals.length===0) return null;
+  const p=getP(pid); if(vals.length<p.rub.length) return {partial:true, v:vals.reduce((a,b)=>a+b,0)/vals.length*2.5};
+  return {v:vals.reduce((a,b)=>a+b,0)/vals.length*2.5};
+}
+function qual(v){ if(v==null) return ""; if(v<5) return "IN"; if(v<6) return "SU"; if(v<7) return "BI"; if(v<9) return "NT"; return "SB"; }
+const qualNom={IN:"Insuficiente",SU:"Suficiente",BI:"Bien",NT:"Notable",SB:"Sobresaliente"};
+const qualCol={IN:"#f4a493",SU:"#f6d27f",BI:"#b7d99c",NT:"#8fd0c6",SB:"#9da2e6"};
+function fmt(v){return v==null?"–":(Math.round(v*10)/10).toLocaleString("fr-FR",{minimumFractionDigits:1,maximumFractionDigits:1})}
+function heat(v){ if(v==null) return `<span class="small">–</span>`; const q=qual(v); return `<span class="heat" style="background:${qualCol[q]}">${fmt(v)}</span>`; }
+function avg(arr){const a=arr.filter(x=>x!=null); return a.length? a.reduce((s,x)=>s+x,0)/a.length : null;}
+function studentAvg(sid,tri){ return avg(PLANCHES.filter(p=>tri==="all"||p.tri==tri).map(p=>{const g=gradeOf(sid,p.id);return g&&!g.partial?g.v:null})); }
+const clsOf=id=>CLASSES.find(c=>c.id===id);
+
+function vProf(){
+  if(!isUnlocked()){
+    return `<div class="view"><section class="block"><div class="wrap" style="max-width:640px;text-align:center;padding-top:40px">
+      <div style="font-size:70px">🎨🔒</div>
+      <h2 class="sec">Espace de Mathilde${es("Área privada de Mathilde","lg")}</h2>
+      <p class="sub" style="margin:0 auto 22px">Espace privé pour gérer les élèves des trois classes de 3º, les évaluer avec les rubriques et consulter le grand résumé des notes.${es("Área privada para gestionar el alumnado de los tres grupos de 3º, evaluarlo con las rúbricas y consultar el gran resumen de notas.")}</p>
+      <button class="btn primary" id="openPw">Déverrouiller l’espace ✨ <small style="opacity:.8">/ desbloquear</small></button>
+    </div></section></div>`;
+  }
+  const tabs=[["eleves","👧 Élèves","Alumnado"],["evaluer","✍️ Évaluer","Evaluar"],["resume","📊 Résumé","Resumen"],["sauvegarde","💾 Sauvegarde","Copia de seguridad"]];
+  let body="";
+  if(ui.tab==="eleves") body=tabEleves();
+  else if(ui.tab==="evaluer") body=tabEvaluer();
+  else if(ui.tab==="resume") body=tabResume();
+  else body=tabSauvegarde();
+  const tot=CLASSES.reduce((a,c)=>a+db.eleves[c.id].length,0);
+  return `<div class="view"><section class="block"><div class="wrap">
+    <div style="display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:18px">
+      <div><span class="kicker">Bonjour Mathilde !</span><h2 class="sec" style="margin:0">Espace privé <span class="hand">${tot} élèves</span>${es("Área privada · "+tot+" alumnos","lg")}</h2></div>
+      <button class="btn sm ghost" id="lockBtn" style="margin-left:auto">🔒 Verrouiller <small style="opacity:.7">/ bloquear</small></button>
+    </div>
+    <div class="tabs">${tabs.map(([k,l,e])=>`<button data-tab="${k}" class="${ui.tab===k?"on":""}">${l}<span class="nes">${e}</span></button>`).join("")}</div>
+    ${body}
+  </div></section></div>`;
+}
+function classTabs(cur, attr, withAll){
+  return `<div class="classtabs">${withAll?`<button data-${attr}="all" class="${cur==="all"?"on":""}" style="--cls:var(--ink)">Toutes</button>`:""}${CLASSES.map(c=>`<button data-${attr}="${c.id}" class="${cur===c.id?"on":""}" style="--cls:${c.col}">${c.nom} <small style="font-family:var(--f-body);font-size:12px;opacity:.8">(${db.eleves[c.id].length})</small></button>`).join("")}</div>`;
+}
+function tabEleves(){
+  const list=db.eleves[ui.cls]; const c=clsOf(ui.cls);
+  return `<div class="toolbar">${classTabs(ui.cls,"cls")}</div>
+  <div class="dgrid">
+    <div class="card" style="grid-column:span 7">
+      <h4><span class="ic" style="background:${c.col}33">👧</span><span class="hb">Élèves de ${c.nom}${es("Alumnado de "+c.nom)}</span></h4>
+      ${list.length?`<div class="slist">${list.map((s,i)=>`<div class="srow"><span class="n">${i+1}</span><input value="${esc(s.nom)}" data-ren="${s.id}" aria-label="Nom de l’élève"><button class="iconbtn" data-up="${s.id}" title="Monter">↑</button><button class="iconbtn" data-del="${s.id}" title="Supprimer">🗑️</button></div>`).join("")}</div>`
+      :`<div class="empty"><div class="big">🖍️</div>Aucun élève pour l’instant.<br>Ajoute-les à droite (un par un ou en collant toute la liste).${es("Todavía no hay alumnos. Añádelos a la derecha, uno a uno o pegando la lista entera.","nob")}</div>`}
+    </div>
+    <div class="card" style="grid-column:span 5">
+      <h4><span class="ic" style="background:#fdf0d2">➕</span><span class="hb">Ajouter${es("Añadir")}</span></h4>
+      <div style="display:flex;gap:8px"><input class="field" id="addName" placeholder="Prénom Nom"><button class="btn sm primary" id="addOne">Ajouter <small style="opacity:.8">/ añadir</small></button></div>
+      <h4 style="margin-top:20px"><span class="ic" style="background:#dcefee">📋</span><span class="hb">Coller une liste${es("Pegar una lista (un alumno por línea)")}</span></h4>
+      <textarea class="field" id="bulk" rows="7" placeholder="Un élève par ligne&#10;(copié depuis Excel, Global Educa, etc.)"></textarea>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button class="btn sm teal" id="addBulk">Ajouter la liste <small style="opacity:.8">/ añadir lista</small></button><button class="btn sm ghost" id="sortAZ">Trier A → Z <small style="opacity:.7">/ ordenar</small></button></div>
+    </div>
+  </div>`;
+}
+function tabEvaluer(){
+  const p=getP(ui.pl); const list=db.eleves[ui.cls]; const c=clsOf(ui.cls);
+  const grades=list.map(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial?g.v:null});
+  const cavg=avg(grades); const done=grades.filter(x=>x!=null).length;
+  return `<div class="toolbar">${classTabs(ui.cls,"cls")}</div>
+  <div class="toolbar">
+    <select class="field" id="plSel" aria-label="Planche">${PLANCHES.map(x=>`<option value="${x.id}" ${x.id===p.id?"selected":""}>${x.n}. ${x.titre} · ${x.es.t} (${x.mois})</option>`).join("")}</select>
+    <button class="btn sm" id="showRub">📋 Voir la rubrique <small style="opacity:.7">/ ver rúbrica</small></button>
+    <button class="btn sm ochre" data-print="rubrique" data-id="${p.id}">🖨️ Rubrique vierge <small style="opacity:.7">/ en blanco</small></button>
+    <button class="btn sm teal" id="printClassRubs">🖨️ Rubriques remplies de ${c.nom} <small style="opacity:.8">/ rellenas</small></button>
+  </div>
+  <div class="stats">
+    <div class="stat" style="--cls:${c.col}"><div class="k">Moyenne ${c.nom} · planche ${p.n}<span class="es nob">Media · lámina ${p.n}</span></div><div class="v">${fmt(cavg)}</div><div class="bar"><i style="width:${cavg?cavg*10:0}%"></i></div></div>
+    <div class="stat"><div class="k">Évalués<span class="es nob">Evaluados</span></div><div class="v">${done}<span style="font-size:22px;color:var(--ink2)">/${list.length}</span></div><div class="bar"><i style="width:${list.length?done/list.length*100:0}%;background:var(--ochre)"></i></div></div>
+    <div class="stat"><div class="k">Niveaux<span class="es nob">Niveles</span></div><div class="small" style="margin-top:6px;line-height:1.8">${LEVELS.map(l=>`<b>${l.n}</b> ${l.nom} <i style="opacity:.7">/ ${l.es}</i>`).join("<br>")}</div></div>
+  </div>
+  <div id="rubBox" style="display:none" class="card" ><h4>📋 ${p.titre}</h4>${rubTable(p)}</div>
+  ${list.length?`<div class="tbl-scroll"><table class="eval"><thead><tr><th>Élève<span class="es nob">Alumno/a</span></th>${p.rub.map((r,i)=>`<th title="${esc(r.c)}">${esc(r.c)}<span class="es nob">${p.es.r[i]}</span></th>`).join("")}<th>Note<span class="es nob">Nota</span></th><th>Observations<span class="es nob">Observaciones</span></th></tr></thead><tbody>
+    ${list.map(s=>{const e=db.notes[s.id]?.[p.id]||{l:[],o:""}; const g=gradeOf(s.id,p.id);
+      return `<tr><td>${esc(s.nom)}</td>${p.rub.map((r,ci)=>`<td><div class="lvls">${[1,2,3,4].map(n=>`<button class="l${n} ${e.l[ci]===n?"on":""}" data-sid="${s.id}" data-ci="${ci}" data-n="${n}" title="${esc(r.d[n-1])}">${n}</button>`).join("")}</div></td>`).join("")}
+      <td><span class="grade"><b>${g?fmt(g.v):"–"}</b>${g?(g.partial?`<span class="qual" style="background:var(--paper2)">incomplet / incompleta</span>`:`<span class="qual q-${qual(g.v)}">${qual(g.v)}</span>`):""}</span></td>
+      <td><textarea class="obs" rows="1" data-obs="${s.id}" placeholder="…">${esc(e.o||"")}</textarea></td></tr>`}).join("")}
+  </tbody></table></div><p class="small">💡 Survole un bouton 1-4 pour voir le descripteur de la rubrique. Tout est enregistré automatiquement dans ce navigateur.${es("Pasa el ratón por un botón 1-4 para ver el descriptor. Todo se guarda automáticamente en este navegador.")}</p>`
+  :`<div class="empty"><div class="big">👧</div>Aucun élève dans ${c.nom}. <a href="#" data-tab="eleves">Ajoute des élèves</a> d’abord.${es("No hay alumnos en "+c.nom+". Añade alumnado primero.","nob")}</div>`}`;
+}
+function tabResume(){
+  const tri=ui.sumTri; const pls=PLANCHES.filter(p=>tri==="all"||p.tri==tri);
+  const clsList= ui.sumCls==="all"? CLASSES : [clsOf(ui.sumCls)];
+  // stats par classe
+  const cstats=CLASSES.map(c=>{const avgs=db.eleves[c.id].map(s=>studentAvg(s.id,tri)); const a=avg(avgs); const dist={IN:0,SU:0,BI:0,NT:0,SB:0}; avgs.forEach(v=>{if(v!=null)dist[qual(v)]++}); const n=avgs.filter(v=>v!=null).length; return {c,a,dist,n,tot:avgs.length}});
+  const all=avg(CLASSES.flatMap(c=>db.eleves[c.id].map(s=>studentAvg(s.id,tri))));
+  const anyStudents=CLASSES.some(c=>db.eleves[c.id].length);
+  return `<div class="toolbar">${classTabs(ui.sumCls,"scls",true)}
+    <select class="field" id="triSel" aria-label="Trimestre"><option value="all" ${tri==="all"?"selected":""}>Toute l’année / Todo el curso</option><option value="1" ${tri=="1"?"selected":""}>1er trimestre / 1.er trimestre</option><option value="2" ${tri=="2"?"selected":""}>2e trimestre / 2.º trimestre</option><option value="3" ${tri=="3"?"selected":""}>3e trimestre / 3.er trimestre</option></select>
+    <button class="btn sm teal" id="csvBtn">⬇️ CSV (Excel)</button><button class="btn sm ochre" id="printSum">🖨️ Imprimer <small style="opacity:.7">/ imprimir</small></button></div>
+  ${!anyStudents?`<div class="empty"><div class="big">📊</div>Ajoute des élèves et évalue des planches pour voir le résumé.${es("Añade alumnado y evalúa láminas para ver el resumen.","nob")}</div>`:`
+  <div class="stats">
+    <div class="stat" style="--cls:var(--ink)"><div class="k">Moyenne générale · 3º<span class="es nob">Media general</span></div><div class="v">${fmt(all)}</div><div class="bar"><i style="width:${all?all*10:0}%"></i></div></div>
+    ${cstats.map(s=>`<div class="stat" style="--cls:${s.c.col}"><div class="k">${s.c.nom} · ${s.n}/${s.tot} évalués<span class="es nob">evaluados</span></div><div class="v" style="color:${s.c.col}">${fmt(s.a)}</div><div class="bar"><i style="width:${s.a?s.a*10:0}%"></i></div>
+      <div class="dist">${Object.keys(s.dist).map(k=>s.dist[k]?`<i style="width:${s.dist[k]/Math.max(1,s.n)*100}%;background:${qualCol[k]}" title="${qualNom[k]}: ${s.dist[k]}"></i>`:"").join("")}</div></div>`).join("")}
+  </div>
+  <div class="legend">${Object.keys(qualCol).map(k=>`<span><i style="background:${qualCol[k]}"></i>${k} · ${qualNom[k]}</span>`).join("")}</div>
+
+  <div class="card" style="margin:18px 0"><h4><span class="ic" style="background:#fdf0d2">📈</span><span class="hb">Comparaison par planche et par classe${es("Comparación por lámina y por clase")}</span></h4>
+    ${(()=>{const ev=pls.filter(p=>CLASSES.some(c=>db.eleves[c.id].some(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial})));return ev.length?"":`<p class="small">Aucune planche évaluée pour cette période.${es("Ninguna lámina evaluada en este periodo.")}</p>`})()}
+    <div class="cmpbars">${pls.filter(p=>CLASSES.some(c=>db.eleves[c.id].some(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial}))).map(p=>`<div class="row"><div class="lbl">${p.n}. ${p.titre}${es(p.es.t,"nob")}</div><div class="bars">${CLASSES.map(c=>{const a=avg(db.eleves[c.id].map(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial?g.v:null}));return `<div class="b"><span class="t">${c.nom.replace("º ","")}</span><div class="track"><i style="width:${a?a*10:0}%;background:${c.col}"></i></div><span style="width:34px">${fmt(a)}</span></div>`}).join("")}</div></div>`).join("")}</div>
+  </div>
+
+  <div class="card" style="padding:12px"><h4 style="padding:6px"><span class="ic" style="background:#dcefee">🗂️</span><span class="hb">Toutes les notes${es("Todas las notas")}</span></h4>
+  <div class="tbl-scroll" style="max-height:640px;overflow:auto"><table class="sum"><thead><tr><th style="text-align:left;left:0;z-index:2">Élève / Alumno</th>${pls.map(p=>`<th title="${esc(p.titre)} · ${esc(p.es.t)}">P${p.n}</th>`).join("")}<th>Moyenne / Media</th><th>Calif.</th></tr></thead><tbody>
+  ${clsList.map(c=>{const st=db.eleves[c.id]; if(!st.length) return `<tr class="cls"><td colspan="${pls.length+3}" style="color:${c.col}">${c.nom} — aucun élève / sin alumnos</td></tr>`;
+     const rows=st.map(s=>{const a=studentAvg(s.id,tri);return `<tr><td class="nm">${esc(s.nom)}</td>${pls.map(p=>{const g=gradeOf(s.id,p.id);return `<td>${g?(g.partial?`<span class="small">(${fmt(g.v)})</span>`:heat(g.v)):`<span class="small">–</span>`}</td>`}).join("")}<td><b>${heat(a)}</b></td><td>${a!=null?`<span class="qual q-${qual(a)}">${qual(a)}</span>`:""}</td></tr>`}).join("");
+     const ca=avg(st.map(s=>studentAvg(s.id,tri)));
+     return `<tr class="cls"><td colspan="${pls.length+3}" style="color:${c.col}">● ${c.nom}</td></tr>${rows}<tr class="avg"><td class="nm" style="background:#fdf6e3">Moyenne / Media ${c.nom}</td>${pls.map(p=>`<td>${heat(avg(st.map(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial?g.v:null})))}</td>`).join("")}<td>${heat(ca)}</td><td>${ca!=null?`<span class="qual q-${qual(ca)}">${qual(ca)}</span>`:""}</td></tr>`}).join("")}
+  </tbody></table></div><p class="small" style="padding:0 8px">Entre parenthèses : évaluation incomplète (non comptée dans la moyenne).${es("Entre paréntesis: evaluación incompleta (no cuenta en la media).")}</p></div>`}`;
+}
+function tabSauvegarde(){
+  return `<div class="dgrid">
+    <div class="card"><h4><span class="ic" style="background:#dcefee">💾</span><span class="hb">Exporter une sauvegarde${es("Exportar copia de seguridad")}</span></h4><p class="small" style="font-size:14.5px">Les données sont enregistrées <b>dans ce navigateur</b> (rien n’est envoyé sur Internet). Télécharge régulièrement une copie pour ne rien perdre ou pour passer à un autre ordinateur.${es("Los datos se guardan <b>en este navegador</b> (no se envía nada a Internet). Descarga una copia a menudo para no perder nada o para cambiar de ordenador.")}</p><button class="btn teal" id="expJson">⬇️ Télécharger la sauvegarde (.json)</button></div>
+    <div class="card"><h4><span class="ic" style="background:#fdf0d2">📂</span><span class="hb">Importer${es("Importar")}</span></h4><p class="small" style="font-size:14.5px">Recharge une sauvegarde .json. Attention : elle remplace les données actuelles.${es("Carga una copia .json. Atención: sustituye los datos actuales.")}</p><input type="file" id="impFile" accept=".json,application/json" class="field"></div>
+    <div class="card"><h4><span class="ic" style="background:#e3e4f4">📊</span><span class="hb">Excel${es("Hoja de cálculo")}</span></h4><p class="small" style="font-size:14.5px">Exporte toutes les notes (toutes classes, toutes planches) en CSV pour Excel ou Global Educa.${es("Exporta todas las notas (todas las clases y láminas) en CSV para Excel o Global Educa.")}</p><button class="btn indigo" id="csvAll">⬇️ Exporter CSV</button></div>
+    <div class="card"><h4><span class="ic" style="background:#fde4df">🧨</span><span class="hb">Réinitialiser${es("Reiniciar")}</span></h4><p class="small" style="font-size:14.5px">Efface tous les élèves et toutes les notes de ce navigateur.${es("Borra todo el alumnado y todas las notas de este navegador.")}</p><button class="btn ghost" id="resetAll" style="border-color:var(--red);color:var(--red)">Tout effacer</button></div>
+  </div>`;
+}
+function download(name,content,type){
+  const blob=new Blob([content],{type}); const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+}
+function csvExport(){
+  const sep=";"; const q=s=>`"${String(s).replace(/"/g,'""')}"`;
+  let rows=[["Classe","Élève",...PLANCHES.map(p=>`P${p.n} ${p.titre}`),"Moy. T1","Moy. T2","Moy. T3","Moyenne annuelle","Calificación"].map(q).join(sep)];
+  CLASSES.forEach(c=>db.eleves[c.id].forEach(s=>{
+    const a=studentAvg(s.id,"all");
+    rows.push([c.nom,s.nom,...PLANCHES.map(p=>{const g=gradeOf(s.id,p.id);return g&&!g.partial?fmt(g.v):""}),fmt(studentAvg(s.id,1)),fmt(studentAvg(s.id,2)),fmt(studentAvg(s.id,3)),a!=null?fmt(a):"",a!=null?qualNom[qual(a)]:""].map(x=>q(x==="–"?"":x)).join(sep));
+  }));
+  download("mathilde-arts-notes.csv","﻿"+rows.join("\r\n"),"text/csv;charset=utf-8");
+}
+function printSummary(){
+  const tri=ui.sumTri; const pls=PLANCHES.filter(p=>tri==="all"||p.tri==tri);
+  const clsList= ui.sumCls==="all"? CLASSES : [clsOf(ui.sumCls)];
+  let h="";
+  clsList.forEach(c=>{const st=db.eleves[c.id];
+    h+=`<div class="sheet p-sum"><div class="sh-head"><div class="lg">Mathilde <span>Arts</span> <small style="font-family:var(--f-body);font-size:9pt;color:#666">· Résumé des notes · ${tri==="all"?"Année":"Trimestre "+tri}</small></div><div class="nb" style="width:auto;border-radius:10px;padding:0 10px">${c.nom}</div></div>
+    <table><thead><tr><th>Élève</th>${pls.map(p=>`<th>P${p.n}</th>`).join("")}<th>Moy.</th><th>Calif.</th></tr></thead><tbody>
+    ${st.map(s=>{const a=studentAvg(s.id,tri);return `<tr><td class="nm">${esc(s.nom)}</td>${pls.map(p=>{const g=gradeOf(s.id,p.id);return `<td>${g&&!g.partial?fmt(g.v):""}</td>`}).join("")}<td><b>${a!=null?fmt(a):""}</b></td><td>${a!=null?qual(a):""}</td></tr>`}).join("")}
+    <tr><td class="nm"><b>Moyenne classe</b></td>${pls.map(p=>`<td><b>${fmt(avg(st.map(s=>{const g=gradeOf(s.id,p.id);return g&&!g.partial?g.v:null})))}</b></td>`).join("")}<td><b>${fmt(avg(st.map(s=>studentAvg(s.id,tri))))}</b></td><td></td></tr>
+    </tbody></table><p style="font-size:8pt;color:#555;margin-top:6px">${pls.map(p=>`P${p.n} = ${p.titre}`).join(" · ")}</p></div>`;});
+  doPrint(h);
+}
+function printClassRubrics(){
+  const p=getP(ui.pl); const st=db.eleves[ui.cls]; if(!st.length){toast("Aucun élève dans cette classe");return}
+  const h=st.map(s=>{
+    const e=db.notes[s.id]?.[p.id]||{l:[],o:""}; const g=gradeOf(s.id,p.id);
+    let r=rubriqueHTML(p,s.nom);
+    // marquer les niveaux choisis
+    p.rub.forEach((cr,ci)=>{ const n=e.l[ci]; if(n){ r=r.replace(`<td>☐ ${cr.d[n-1]}</td>`,`<td style="background:#e8e8e8;font-weight:800">☒ ${cr.d[n-1]}</td>`); } });
+    let k=0; r=r.replace(/<td class="sc"><\/td>/g,()=>{const n=e.l[k++];return `<td class="sc"><b>${n||""}</b></td>`});
+    r=r.replace("______ / 10 &nbsp;&nbsp; <b>Calif.:</b> ______", `<b style="font-size:13pt">${g&&!g.partial?fmt(g.v):"____"}</b> / 10 &nbsp;&nbsp; <b>Calif.:</b> ${g&&!g.partial?qualNom[qual(g.v)]:"______"}`);
+    r=r.replace('/ observaciones</i><b> :</b>',`/ observaciones</i><b> :</b><br>${esc(e.o||"")}`);
+    r=r.replace("Classe : 3º ___","Classe : "+clsOf(ui.cls).nom);
+    return r;
+  }).join("");
+  doPrint(h);
+}
+
+/* =========================================================
+   Routeur & événements
+   ========================================================= */
+function render(){
+  const h=location.hash.replace(/^#\/?/,"")||"accueil";
+  const [route,arg]=h.split("/");
+  document.querySelectorAll("nav.main a").forEach(a=>a.classList.toggle("on",a.dataset.r===route||(route==="planche"&&a.dataset.r==="planches")));
+  let html="";
+  switch(route){
+    case "planches": html=vPlanches(); break;
+    case "planche": html=vPlanche(arg); break;
+    case "calendrier": html=vCalendrier(); break;
+    case "atelier": html=vAtelier(); break;
+    case "curriculum": html=vCurriculum(); break;
+    case "prof": html=vProf(); break;
+    default: html=vAccueil();
+  }
+  app.innerHTML=html;
+  $("#nav").classList.remove("open");
+}
+function rerenderKeepScroll(){const y=window.scrollY;render();window.scrollTo(0,y);}
+window.addEventListener("hashchange",()=>{render();window.scrollTo({top:0,behavior:"instant"in window?"instant":"auto"})});
+$("#burger").onclick=()=>$("#nav").classList.toggle("open");
+
+app.addEventListener("click",e=>{
+  const t=e.target.closest("button, a"); if(!t) return;
+  if(t.dataset.f){filtreTri=t.dataset.f;rerenderKeepScroll();return}
+  if(t.dataset.print){printPlanche(t.dataset.id,t.dataset.print);return}
+  if(t.id==="openPw"){requireUnlock(()=>render(),"Mot de passe de l’espace privé.");return}
+  if(t.id==="lockBtn"){sset("ma_unlock",null);toast("Espace verrouillé 🔒");render();return}
+  if(t.dataset.tab){e.preventDefault();ui.tab=t.dataset.tab;saveUi();rerenderKeepScroll();return}
+  if(t.dataset.cls){ui.cls=t.dataset.cls;saveUi();rerenderKeepScroll();return}
+  if(t.dataset.scls){ui.sumCls=t.dataset.scls;saveUi();rerenderKeepScroll();return}
+  if(t.id==="addOne"){const v=$("#addName").value.trim(); if(!v)return; db.eleves[ui.cls].push({id:uid(),nom:v}); save(); rerenderKeepScroll(); setTimeout(()=>$("#addName")&&$("#addName").focus(),20); return}
+  if(t.id==="addBulk"){const lines=$("#bulk").value.split(/\r?\n/).map(s=>s.replace(/\t/g," ").trim()).filter(Boolean); if(!lines.length)return; lines.forEach(n=>db.eleves[ui.cls].push({id:uid(),nom:n})); save(); toast(`${lines.length} élève(s) ajouté(s) ✨`); rerenderKeepScroll(); return}
+  if(t.id==="sortAZ"){db.eleves[ui.cls].sort((a,b)=>a.nom.localeCompare(b.nom,"es")); save(); rerenderKeepScroll(); return}
+  if(t.dataset.del){const s=db.eleves[ui.cls].find(x=>x.id===t.dataset.del); if(s&&confirm(`Supprimer ${s.nom} et toutes ses notes ?`)){db.eleves[ui.cls]=db.eleves[ui.cls].filter(x=>x.id!==s.id); delete db.notes[s.id]; save(); rerenderKeepScroll();} return}
+  if(t.dataset.up){const l=db.eleves[ui.cls]; const i=l.findIndex(x=>x.id===t.dataset.up); if(i>0){[l[i-1],l[i]]=[l[i],l[i-1]]; save(); rerenderKeepScroll();} return}
+  if(t.dataset.sid){const {sid,ci,n}=t.dataset; db.notes[sid]=db.notes[sid]||{}; const e2=db.notes[sid][ui.pl]=db.notes[sid][ui.pl]||{l:[],o:""}; const v=+n; e2.l[+ci]= e2.l[+ci]===v?0:v; save(); rerenderKeepScroll(); return}
+  if(t.id==="showRub"){const b=$("#rubBox"); b.style.display=b.style.display==="none"?"block":"none"; return}
+  if(t.id==="printClassRubs"){printClassRubrics();return}
+  if(t.id==="csvBtn"||t.id==="csvAll"){csvExport();return}
+  if(t.id==="printSum"){printSummary();return}
+  if(t.id==="expJson"){download(`mathilde-arts-sauvegarde-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(db,null,1),"application/json");toast("Sauvegarde téléchargée 💾");return}
+  if(t.id==="resetAll"){if(confirm("Effacer TOUS les élèves et TOUTES les notes ?")&&confirm("Vraiment ? Cette action est définitive.")){db={eleves:{"3A":[],"3B":[],"3C":[]},notes:{},ver:1};save();toast("Données effacées");rerenderKeepScroll();}return}
+});
+app.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.id==="plSel"){ui.pl=t.value;saveUi();rerenderKeepScroll();return}
+  if(t.id==="triSel"){ui.sumTri=t.value;saveUi();rerenderKeepScroll();return}
+  if(t.dataset.ren){const s=CLASSES.flatMap(c=>db.eleves[c.id]).find(x=>x.id===t.dataset.ren); if(s){s.nom=t.value.trim()||s.nom;save();toast("Nom modifié");} return}
+  if(t.dataset.obs){const sid=t.dataset.obs; db.notes[sid]=db.notes[sid]||{}; const e2=db.notes[sid][ui.pl]=db.notes[sid][ui.pl]||{l:[],o:""}; e2.o=t.value; save(); toast("Observation enregistrée"); return}
+  if(t.id==="impFile"&&t.files[0]){const r=new FileReader(); r.onload=()=>{try{const d=JSON.parse(r.result); if(!d.eleves||!d.notes) throw 0; ["3A","3B","3C"].forEach(k=>d.eleves[k]=d.eleves[k]||[]); db=d; save(); toast("Sauvegarde importée ✅"); rerenderKeepScroll();}catch(err){toast("Fichier invalide ❌")}}; r.readAsText(t.files[0]); return}
+});
+app.addEventListener("keydown",e=>{ if(e.target.id==="addName"&&e.key==="Enter"){ $("#addOne").click(); } });
+
+render();
+</script>
+</body>
+</html>
